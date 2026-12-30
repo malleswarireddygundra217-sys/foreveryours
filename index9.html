@@ -1,0 +1,653 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart &amp; Checkout — Forever Yours</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'blush-pink': '#F4D9DC',
+        'warm-ivory': '#FAF6F0',
+        'cream-white': '#FFFDF9',
+        'muted-lavender': '#E3D9EB',
+        'sage-green': '#6B7F6E',
+        'champagne-gold': '#C8A96A',
+        'success': '#386A45',
+        'warning': '#8E6312',
+        'light-primary': '#703341',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8C4A58',
+        'light-on-primary-container': '#FFCBD3',
+        'light-secondary': '#506353',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D2E8D4',
+        'light-on-secondary-container': '#223427',
+        'light-tertiary': '#5A430E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F6D491',
+        'light-on-tertiary-container': '#261A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F3',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FDF9F3',
+        'light-surface-dim': '#DDDAD4',
+        'light-surface-bright': '#FFFDF9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3ED',
+        'light-surface-container': '#F1EDE7',
+        'light-surface-container-high': '#EBE8E2',
+        'light-surface-container-highest': '#E6E2DC',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#F4DDDF',
+        'light-on-surface-variant': '#524345',
+        'light-outline': '#857375',
+        'light-outline-variant': '#D7C1C4',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EA',
+        'light-inverse-primary': '#FFB2BF',
+        'dark-primary': '#FFB2BF',
+        'dark-on-primary': '#551D2B',
+        'dark-primary-container': '#8C4A58',
+        'dark-on-primary-container': '#FFCBD3',
+        'dark-secondary': '#B7CCB8',
+        'dark-on-secondary': '#223427',
+        'dark-secondary-container': '#384B3C',
+        'dark-on-secondary-container': '#D2E8D4',
+        'dark-tertiary': '#E3C281',
+        'dark-on-tertiary': '#402D00',
+        'dark-tertiary-container': '#735B24',
+        'dark-on-tertiary-container': '#FFEFD5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141310',
+        'dark-on-background': '#E6E2DC',
+        'dark-surface': '#141310',
+        'dark-surface-dim': '#141310',
+        'dark-surface-bright': '#3A3935',
+        'dark-surface-container-lowest': '#0F0E0B',
+        'dark-surface-container-low': '#1C1C18',
+        'dark-surface-container': '#20201C',
+        'dark-surface-container-high': '#2B2A26',
+        'dark-surface-container-highest': '#363531',
+        'dark-on-surface': '#E6E2DC',
+        'dark-surface-variant': '#524345',
+        'dark-on-surface-variant': '#D7C1C4',
+        'dark-outline': '#9F8C8E',
+        'dark-outline-variant': '#524345',
+        'dark-inverse-surface': '#E6E2DC',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#8C4A58',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-sm': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Gelasio"', 'sans-serif'],
+        'headline': ['"Gelasio"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- A. Announcement Bar -->
+  <div class="bg-light-primary text-light-on-primary px-gutter-md py-gutter-sm">
+    <div class="max-w-[1280px] mx-auto flex flex-wrap items-center justify-center gap-x-gutter-lg gap-y-gutter-xs text-center">
+      <span data-design-text-token="label-md" class="font-label text-label-md">Make Every Moment Bloom.</span>
+      <span aria-hidden="true" class="hidden sm:inline text-light-on-primary-container">•</span>
+      <span data-design-text-token="label-md" class="font-label text-label-md">Customized Floral Gifts Made With Love.</span>
+    </div>
+  </div>
+
+  <!-- B. Navigation Bar (Exact Shell Parity) -->
+  <header class="sticky top-0 z-30 bg-light-surface-bright border-b border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <a href="../forever-yours-homepage/ForeverYoursHomepage.html" class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">local_florist</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tracking-tight">Forever Yours</span>
+        </a>
+      </div>
+
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../forever-yours-homepage/ForeverYoursHomepage.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Home</a>
+        <a href="../shop-catalogue/ShopCatalogue.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Shop</a>
+        <a href="../forever-yours-homepage/ForeverYoursHomepage.html#categories" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Categories</a>
+        <a href="../customize-bouquet/CustomizeYourBouquet.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Customize Your Bouquet</a>
+        <a href="../forever-yours-homepage/ForeverYoursHomepage.html#why-forever-yours" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Our Story</a>
+        <a href="../contact-support/ForeverYoursContactSupport.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm">
+        <a href="../shop-catalogue/ShopCatalogue.html" aria-label="Search bouquets" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+        </a>
+        <button type="button" aria-label="Wishlist" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-0.5 -right-0.5 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-light-primary text-light-on-primary text-label-sm tabular-nums">1</span>
+        </button>
+        <a href="ForeverYoursCartCheckout.html" aria-label="Shopping bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-variant text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span id="checkout-bag-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-0.5 -right-0.5 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-light-primary text-light-on-primary text-label-sm tabular-nums">2</span>
+        </a>
+        <a href="../my-account/ForeverYoursMyAccount.html" class="hidden sm:inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant px-gutter-md py-gutter-sm text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Login / My Account</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1280px] w-full mx-auto px-gutter-md lg:px-page-margin py-section-sm">
+    <div class="flex flex-col gap-gutter-xs mb-gutter-xl">
+      <h1 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface">Shopping Bag &amp; Checkout</h1>
+      <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">Review your handcrafted keepsakes, enter delivery details, and choose your preferred payment method.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- Left Column: Bag Items + Delivery Address + Payment -->
+      <div class="lg:col-span-7 flex flex-col gap-gutter-xl">
+
+        <!-- 1. Selected Bouquets -->
+        <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Your Selected Bouquets</h2>
+          <div id="cart-items-list" class="flex flex-col gap-gutter-md"></div>
+        </section>
+
+        <!-- 1.5 Personalized Gift Messaging & Packaging Preview -->
+        <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Personalized Gift Messaging &amp; Packaging</h2>
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Complimentary Gift Card</span>
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Wrapping Paper</span>
+              <div class="flex flex-wrap gap-gutter-xs">
+                <button type="button" onclick="selectCartWrap(this, &#39;Korean Ivory Matte&#39;, &#39;bg-warm-ivory&#39;)" class="cart-wrap-btn inline-flex items-center gap-gutter-xs rounded-full border-2 border-light-primary bg-light-surface-variant px-gutter-sm py-gutter-xs text-label-sm">
+                  <span class="w-3 h-3 rounded-full bg-warm-ivory border border-light-outline-variant"></span>
+                  <span>Ivory Matte</span>
+                </button>
+                <button type="button" onclick="selectCartWrap(this, &#39;Blush Silk Tissue&#39;, &#39;bg-blush-pink&#39;)" class="cart-wrap-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs text-label-sm">
+                  <span class="w-3 h-3 rounded-full bg-blush-pink border border-light-outline-variant"></span>
+                  <span>Blush Silk</span>
+                </button>
+                <button type="button" onclick="selectCartWrap(this, &#39;Muted Lavender Linen&#39;, &#39;bg-muted-lavender&#39;)" class="cart-wrap-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs text-label-sm">
+                  <span class="w-3 h-3 rounded-full bg-muted-lavender border border-light-outline-variant"></span>
+                  <span>Lavender</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Ribbon Finish</span>
+              <div class="flex flex-wrap gap-gutter-xs">
+                <button type="button" onclick="selectCartRibbon(this, &#39;Champagne Gold Satin&#39;, &#39;bg-champagne-gold&#39;)" class="cart-ribbon-btn inline-flex items-center gap-gutter-xs rounded-full border-2 border-light-primary bg-light-surface-variant px-gutter-sm py-gutter-xs text-label-sm">
+                  <span class="w-3 h-3 rounded-full bg-champagne-gold border border-light-outline-variant"></span>
+                  <span>Champagne</span>
+                </button>
+                <button type="button" onclick="selectCartRibbon(this, &#39;Burgundy Velvet&#39;, &#39;bg-light-primary&#39;)" class="cart-ribbon-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs text-label-sm">
+                  <span class="w-3 h-3 rounded-full bg-light-primary border border-light-outline-variant"></span>
+                  <span>Burgundy</span>
+                </button>
+                <button type="button" onclick="selectCartRibbon(this, &#39;Sage Botanical&#39;, &#39;bg-sage-green&#39;)" class="cart-ribbon-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs text-label-sm">
+                  <span class="w-3 h-3 rounded-full bg-sage-green border border-light-outline-variant"></span>
+                  <span>Sage</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Custom Gift Message</span>
+              <span id="cart-msg-count" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">53 / 180</span>
+            </div>
+            <textarea id="cart-gift-msg" rows="2" maxlength="180" oninput="updateCartPreview()" placeholder="Add a personal note to be handwritten on your keepsake card..." class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">Happy Birthday! Wishing you memories that never fade.</textarea>
+          </label>
+
+          <!-- Live Packaging & Card Preview -->
+          <div class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Gift Packaging Preview</span>
+              <span id="cart-pkg-summary" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Korean Ivory Matte • Champagne Gold Satin</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-center">
+              <div id="cart-wrap-stage" class="sm:col-span-4 relative rounded-md bg-warm-ivory border border-light-outline-variant p-gutter-sm flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBs1u764HlNajOsmmqV8AcHRyQ_t2dkWmcUyEhTu_ISKJ-EyMb3vkiULFWVnanNqLRYRp2DKyX-8tY7TAU778nkEefjnHCsR6akikMhiZfx8ZMg9heoX1_Mco-SkBLBcNNsSq4O1MoSoiZnIEmYoqbjjG350CZ46qE0y1sVBQXWMGhFsdnPptMoZFHT0AI51ghrYc24RY4piAt2NOxXp3MsDbB2QBj4jL87tW2sSSoKo8CfGF4gIXK3mDYjIg" alt="Gift wrap and ribbon preview" class="w-20 h-20 object-cover rounded-sm border border-light-outline-variant">
+                <div id="cart-ribbon-band" class="absolute inset-x-0 bottom-2.5 h-2 bg-champagne-gold opacity-90"></div>
+              </div>
+              <div class="sm:col-span-8 rounded-md bg-cream-white border border-champagne-gold p-gutter-md flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-xs text-light-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Wax-Sealed Keepsake Card</span>
+                </div>
+                <p id="cart-card-preview" class="font-headline text-body-md text-light-on-surface italic text-pretty">&#34;Happy Birthday! Wishing you memories that never fade.&#34;</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. Delivery Address Input -->
+        <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Delivery Details</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Full Name</span>
+              <input type="text" value="Ananya Mehta" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Mobile Number</span>
+              <input type="tel" value="+91 98204 51290" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface">
+            </label>
+            <label class="sm:col-span-2 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email Address</span>
+              <input type="email" value="ananya.mehta@example.in" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface">
+            </label>
+            <label class="sm:col-span-2 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Delivery Address</span>
+              <input type="text" value="402, Rosewood Residency, Pali Hill, Bandra West" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">City</span>
+              <input type="text" value="Mumbai" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">State &amp; PIN Code</span>
+              <input type="text" value="Maharashtra - 400050" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface">
+            </label>
+            <label class="sm:col-span-2 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Delivery Instructions</span>
+              <input type="text" placeholder="e.g., Call recipient upon arrival, leave with reception" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface">
+            </label>
+          </div>
+        </section>
+
+        <!-- 3. Integration-Ready Payment Options -->
+        <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Payment Method</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+            <label onclick="selectPaymentMethod(&#39;upi&#39;, this)" class="payment-option-card rounded-md border-2 border-light-primary bg-light-surface-variant p-gutter-md flex items-center gap-gutter-sm cursor-pointer">
+              <input type="radio" name="payment" value="upi" checked class="text-light-primary focus:ring-light-primary">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">UPI (GPay / PhonePe)</span>
+            </label>
+            <label onclick="selectPaymentMethod(&#39;card&#39;, this)" class="payment-option-card rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex items-center gap-gutter-sm cursor-pointer">
+              <input type="radio" name="payment" value="card" class="text-light-primary focus:ring-light-primary">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Credit / Debit Cards</span>
+            </label>
+            <label onclick="selectPaymentMethod(&#39;netbanking&#39;, this)" class="payment-option-card rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex items-center gap-gutter-sm cursor-pointer">
+              <input type="radio" name="payment" value="netbanking" class="text-light-primary focus:ring-light-primary">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Net Banking</span>
+            </label>
+            <label onclick="selectPaymentMethod(&#39;cod&#39;, this)" class="payment-option-card rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm cursor-pointer">
+              <span class="flex items-center gap-gutter-sm">
+                <input type="radio" name="payment" value="cod" class="text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface whitespace-nowrap">Cash on Delivery</span>
+              </span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm rounded-full bg-light-tertiary-container text-light-tertiary px-gutter-sm py-0.5 tabular-nums whitespace-nowrap">₹99 Advance</span>
+            </label>
+          </div>
+
+          <!-- COD Advance Payment Notice -->
+          <div id="cod-advance-box" hidden class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-tertiary text-[20px] mt-0.5">payments</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Small Advance Payment for COD Orders (₹99)</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Since every Forever Yours keepsake is handcrafted to order, Cash on Delivery requires a small <strong class="text-light-on-surface tabular-nums">₹99</strong> booking advance via UPI or Card (also acts as the <strong class="text-light-on-surface tabular-nums">₹99</strong> cancellation fee if cancelled after crafting starts). The remaining <strong id="cod-box-balance" class="text-light-on-surface tabular-nums">₹2,339</strong> is payable at delivery.</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Pay ₹99 advance via:</span>
+              <button type="button" onclick="selectCodAdvanceChannel(this, &#39;UPI&#39;)" class="cod-channel-btn rounded-full border-2 border-light-primary bg-light-surface-variant px-gutter-md py-1 font-label text-label-sm text-light-on-surface">UPI (GPay / PhonePe)</button>
+              <button type="button" onclick="selectCodAdvanceChannel(this, &#39;Card&#39;)" class="cod-channel-btn rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-1 font-label text-label-sm text-light-on-surface-variant">Debit / Credit Card</button>
+            </div>
+          </div>
+
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-light-primary text-[18px] mt-0.5">videocam</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant"><strong class="text-light-on-surface">No Return, Unboxing Video &amp; Cancellation Policy:</strong> Custom handcrafted orders have <strong class="text-light-on-surface">no return or exchange</strong>. A <strong class="text-light-on-surface">continuous, unedited unboxing video</strong> from the sealed parcel is mandatory to accept any refund/replacement for transit damage (within 48 hrs). Free cancellation within 2 hours; <strong class="text-light-on-surface tabular-nums">₹99 cancellation fee</strong> applies after crafting starts or COD refusal.</p>
+          </div>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Payment options are integration-ready placeholders; connect Razorpay or Stripe to process live transactions.</p>
+        </section>
+      </div>
+
+      <!-- Right Column: Order Summary -->
+      <aside class="lg:col-span-5 lg:sticky lg:top-24 rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface border-b border-light-outline-variant pb-gutter-sm">Order Summary</h2>
+
+        <!-- Coupon -->
+        <div class="flex gap-gutter-sm">
+          <input id="coupon-input" type="text" placeholder="Discount code (try BLOOM10)" class="flex-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface">
+          <button type="button" onclick="applyCoupon()" class="rounded-full border border-light-primary text-light-primary px-gutter-md py-gutter-sm hover:bg-light-surface-variant">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Apply</span>
+          </button>
+        </div>
+        <p id="coupon-msg" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-success">BLOOM10 applied: 10% keepsake discount.</p>
+
+        <dl class="flex flex-col gap-gutter-sm text-body-md border-b border-light-outline-variant pb-gutter-md">
+          <div class="flex justify-between">
+            <dt class="text-light-on-surface-variant">Subtotal</dt>
+            <dd id="sum-subtotal" class="font-title text-light-on-surface tabular-nums">₹2,339</dd>
+          </div>
+          <div class="flex justify-between">
+            <dt class="text-light-on-surface-variant">Delivery Charges</dt>
+            <dd class="font-title text-light-on-surface tabular-nums">₹99</dd>
+          </div>
+          <div class="flex justify-between">
+            <dt class="text-light-on-surface-variant">Estimated Delivery</dt>
+            <dd class="font-title text-light-primary tabular-nums">5 to 6 working days</dd>
+          </div>
+          <div class="flex justify-between">
+            <dt class="text-light-on-surface-variant">Gift Wrap &amp; Keepsake Card</dt>
+            <dd class="font-title text-success">Complimentary</dd>
+          </div>
+          <div class="flex justify-between">
+            <dt class="text-light-on-surface-variant">Return Policy</dt>
+            <dd class="font-title text-light-on-surface">No Return (Made to Order)</dd>
+          </div>
+          <div class="flex justify-between">
+            <dt class="text-light-on-surface-variant">Cancellation Fee (after 2 hrs)</dt>
+            <dd class="font-title text-light-on-surface tabular-nums">₹99</dd>
+          </div>
+          <div class="flex justify-between">
+            <dt class="text-light-on-surface-variant">Discount</dt>
+            <dd id="sum-discount" class="font-title text-success tabular-nums">-₹0</dd>
+          </div>
+          <div id="cod-advance-row" class="hidden justify-between pt-gutter-xs border-t border-light-outline-variant">
+            <dt class="text-light-tertiary font-title">COD Advance Payable Now</dt>
+            <dd id="sum-cod-advance" class="font-title text-light-tertiary tabular-nums">₹99</dd>
+          </div>
+          <div id="cod-balance-row" class="hidden justify-between">
+            <dt class="text-light-on-surface-variant">Balance on Delivery (COD)</dt>
+            <dd id="sum-cod-balance" class="font-title text-light-on-surface tabular-nums">₹2,339</dd>
+          </div>
+        </dl>
+
+        <div class="flex items-baseline justify-between">
+          <span id="sum-total-label" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Final Payable</span>
+          <span id="sum-total" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">₹2,438</span>
+        </div>
+
+        <button type="button" onclick="placeOrderNote()" class="w-full rounded-full bg-light-primary text-light-on-primary py-gutter-md px-gutter-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          <span id="checkout-cta-label" data-design-text-token="label-lg" class="font-label text-label-lg">Continue to Payment Gateway</span>
+        </button>
+        <p id="checkout-note" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary text-center">Order payload prepared. Connect your payment gateway to authorize payment.</p>
+      </aside>
+    </div>
+  </main>
+
+  <!-- K. Footer (Exact Shell Parity) -->
+  <footer id="footer" class="bg-light-surface-container border-t border-light-outline-variant py-section-sm mt-section-sm">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Forever Yours</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Handcrafted pipe-cleaner floral keepsakes designed to turn meaningful emotions into lasting gifts.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Explore</h3>
+        <ul class="flex flex-col gap-gutter-xs text-body-md text-light-on-surface-variant">
+          <li><a href="../forever-yours-homepage/ForeverYoursHomepage.html#why-forever-yours" class="hover:text-light-primary">About Forever Yours</a></li>
+          <li><a href="../shop-catalogue/ShopCatalogue.html" class="hover:text-light-primary">Shop</a></li>
+          <li><a href="../customize-bouquet/CustomizeYourBouquet.html" class="hover:text-light-primary">Customization</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Customer Care</h3>
+        <ul class="flex flex-col gap-gutter-xs text-body-md text-light-on-surface-variant">
+          <li><a href="../order-tracking/ForeverYoursOrderTracking.html" class="hover:text-light-primary">Order Tracking</a></li>
+          <li><a href="../contact-support/ForeverYoursContactSupport.html" class="hover:text-light-primary">FAQs &amp; Support</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Connect</h3>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Instagram: @foreveryours.studio</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">care@foreveryours.in</p>
+      </div>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="f5fe8ae8a982b264===../../images/prod_luxury_blush.jpg|||cf92a533e25a7edf===../../images/cat_tulips.jpg">
+    const cart = [
+      { name: 'Custom Blush Tulip & Lavender Bouquet', details: '10 Stems • Korean Ivory Wrap • Birthday Card', price: 1640, originalPrice: 1999, discountPct: 18, qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBs1u764HlNajOsmmqV8AcHRyQ_t2dkWmcUyEhTu_ISKJ-EyMb3vkiULFWVnanNqLRYRp2DKyX-8tY7TAU778nkEefjnHCsR6akikMhiZfx8ZMg9heoX1_Mco-SkBLBcNNsSq4O1MoSoiZnIEmYoqbjjG350CZ46qE0y1sVBQXWMGhFsdnPptMoZFHT0AI51ghrYc24RY4piAt2NOxXp3MsDbB2QBj4jL87tW2sSSoKo8CfGF4gIXK3mDYjIg' },
+      { name: 'Blush Dawn Tulip Trio', details: '3 Stems • Satin Ribbon', price: 699, originalPrice: 849, discountPct: 18, qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDCZ1HfTnaqDcEn6F_-h1OvCuHayZQS9kAbOGyuCZhC6Url1APPXHT-oKUjxB8_PWMylZ3nf10LvkrQEWmUGD7VGjJi6X5M7LmfJY3FXmatUqFgUUMTylBzZ7RC31i2u9dgSeMWMDpV48l6JY-Mz-RN2voXvZN7LPIEQ8myz0WGZFBWHZs20cDK2vDZCaNZfj2-SyQ18-Xb5r-dWj_JNg5jmCTW-ZCs6koVvDK9fy0eOKrRXQ' }
+    ];
+    let discountRate = 0;
+    let selectedPaymentMethod = 'upi';
+    let codAdvanceChannel = 'UPI';
+    const COD_ADVANCE_AMOUNT = 99;
+
+    function renderCart() {
+      const list = document.getElementById('cart-items-list');
+      list.innerHTML = '';
+      let sub = 0;
+      let count = 0;
+      cart.forEach((item, idx) => {
+        sub += item.price * item.qty;
+        count += item.qty;
+        const row = document.createElement('div');
+        row.className = 'flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md';
+        row.innerHTML = `
+          <div class="flex items-center gap-gutter-md">
+            <img src="${item.img}" alt="${item.name}" class="w-20 h-20 object-cover rounded-sm border border-light-outline-variant">
+            <div>
+              <h3 class="font-title text-title-md text-light-on-surface">${item.name}</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">${item.details}</p>
+              <div class="flex flex-wrap items-center gap-gutter-xs mt-1">
+                <span class="font-title text-title-md text-light-primary tabular-nums">₹${item.price.toLocaleString('en-IN')}</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">₹${item.originalPrice.toLocaleString('en-IN')}</span>
+                <span class="inline-flex items-center rounded-full bg-light-tertiary-container text-light-tertiary px-gutter-xs py-0.5 font-label text-label-sm tabular-nums">${item.discountPct}% OFF</span>
+              </div>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-sm self-end sm:self-center">
+            <button type="button" onclick="updCart(${idx}, -1)" class="w-8 h-8 rounded-full border border-light-outline-variant bg-light-surface-container-lowest">-</button>
+            <span class="font-title text-title-md tabular-nums w-6 text-center">${item.qty}</span>
+            <button type="button" onclick="updCart(${idx}, 1)" class="w-8 h-8 rounded-full border border-light-outline-variant bg-light-surface-container-lowest">+</button>
+          </div>
+        `;
+        list.appendChild(row);
+      });
+      const disc = Math.round(sub * discountRate);
+      const total = sub + 99 - disc;
+      const isCod = selectedPaymentMethod === 'cod';
+      const advance = isCod ? Math.min(COD_ADVANCE_AMOUNT, total) : 0;
+      const balance = Math.max(0, total - advance);
+
+      document.getElementById('checkout-bag-count').textContent = count;
+      document.getElementById('sum-subtotal').textContent = '₹' + sub.toLocaleString('en-IN');
+      document.getElementById('sum-discount').textContent = '-₹' + disc.toLocaleString('en-IN');
+
+      const codAdvRow = document.getElementById('cod-advance-row');
+      const codBalRow = document.getElementById('cod-balance-row');
+      if (isCod) {
+        codAdvRow.classList.remove('hidden');
+        codAdvRow.classList.add('flex');
+        codBalRow.classList.remove('hidden');
+        codBalRow.classList.add('flex');
+        document.getElementById('sum-cod-advance').textContent = '₹' + advance.toLocaleString('en-IN');
+        document.getElementById('sum-cod-balance').textContent = '₹' + balance.toLocaleString('en-IN');
+        document.getElementById('cod-box-balance').textContent = '₹' + balance.toLocaleString('en-IN');
+        document.getElementById('sum-total-label').textContent = 'Payable Now (COD Advance)';
+        document.getElementById('sum-total').textContent = '₹' + advance.toLocaleString('en-IN');
+        document.getElementById('checkout-cta-label').textContent = 'Pay ₹' + advance.toLocaleString('en-IN') + ' COD Advance via ' + codAdvanceChannel;
+      } else {
+        codAdvRow.classList.add('hidden');
+        codAdvRow.classList.remove('flex');
+        codBalRow.classList.add('hidden');
+        codBalRow.classList.remove('flex');
+        document.getElementById('sum-total-label').textContent = 'Final Payable';
+        document.getElementById('sum-total').textContent = '₹' + total.toLocaleString('en-IN');
+        document.getElementById('checkout-cta-label').textContent = 'Continue to Payment Gateway';
+      }
+    }
+
+    function selectPaymentMethod(method, labelEl) {
+      selectedPaymentMethod = method;
+      document.querySelectorAll('.payment-option-card').forEach(card => {
+        card.classList.remove('border-2', 'border-light-primary', 'bg-light-surface-variant');
+        card.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-low');
+      });
+      labelEl.classList.add('border-2', 'border-light-primary', 'bg-light-surface-variant');
+      labelEl.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-low');
+      document.getElementById('cod-advance-box').hidden = (method !== 'cod');
+      document.getElementById('checkout-note').hidden = true;
+      renderCart();
+    }
+
+    function selectCodAdvanceChannel(btn, channel) {
+      codAdvanceChannel = channel;
+      document.querySelectorAll('.cod-channel-btn').forEach(b => {
+        b.classList.remove('border-2', 'border-light-primary', 'bg-light-surface-variant', 'text-light-on-surface');
+        b.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface-variant');
+      });
+      btn.classList.add('border-2', 'border-light-primary', 'bg-light-surface-variant', 'text-light-on-surface');
+      btn.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface-variant');
+      renderCart();
+    }
+
+    function updCart(idx, d) {
+      cart[idx].qty = Math.max(1, cart[idx].qty + d);
+      renderCart();
+    }
+
+    function applyCoupon() {
+      const code = document.getElementById('coupon-input').value.trim().toUpperCase();
+      if (code === 'BLOOM10') {
+        discountRate = 0.1;
+        document.getElementById('coupon-msg').hidden = false;
+        renderCart();
+      }
+    }
+
+    function placeOrderNote() {
+      const note = document.getElementById('checkout-note');
+      if (selectedPaymentMethod === 'cod') {
+        note.textContent = 'COD booking payload prepared: ₹99 advance via ' + codAdvanceChannel + ', remaining balance payable on delivery.';
+      } else {
+        note.textContent = 'Order payload prepared. Connect your payment gateway to authorize payment.';
+      }
+      note.hidden = false;
+    }
+
+    let cartWrapLabel = 'Korean Ivory Matte';
+    let cartRibbonLabel = 'Champagne Gold Satin';
+    const cartWrapClasses = ['bg-warm-ivory', 'bg-blush-pink', 'bg-muted-lavender'];
+    const cartRibbonClasses = ['bg-champagne-gold', 'bg-light-primary', 'bg-sage-green'];
+
+    function selectCartWrap(btn, label, bgClass) {
+      document.querySelectorAll('.cart-wrap-btn').forEach(b => {
+        b.classList.remove('border-2', 'border-light-primary', 'bg-light-surface-variant');
+        b.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-low');
+      });
+      btn.classList.add('border-2', 'border-light-primary', 'bg-light-surface-variant');
+      btn.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-low');
+      const stage = document.getElementById('cart-wrap-stage');
+      cartWrapClasses.forEach(c => stage.classList.remove(c));
+      stage.classList.add(bgClass);
+      cartWrapLabel = label;
+      updateCartPreview();
+    }
+
+    function selectCartRibbon(btn, label, bgClass) {
+      document.querySelectorAll('.cart-ribbon-btn').forEach(b => {
+        b.classList.remove('border-2', 'border-light-primary', 'bg-light-surface-variant');
+        b.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-low');
+      });
+      btn.classList.add('border-2', 'border-light-primary', 'bg-light-surface-variant');
+      btn.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-low');
+      const band = document.getElementById('cart-ribbon-band');
+      cartRibbonClasses.forEach(c => band.classList.remove(c));
+      band.classList.add(bgClass);
+      cartRibbonLabel = label;
+      updateCartPreview();
+    }
+
+    function updateCartPreview() {
+      const msg = document.getElementById('cart-gift-msg').value;
+      document.getElementById('cart-msg-count').textContent = msg.length + ' / 180';
+      document.getElementById('cart-card-preview').textContent = msg.trim() ? '"' + msg.trim() + '"' : '"Your handwritten keepsake note will appear here."';
+      document.getElementById('cart-pkg-summary').textContent = cartWrapLabel + ' • ' + cartRibbonLabel;
+    }
+
+    renderCart();
+  </script>
+
+
+</body></html>

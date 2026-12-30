@@ -1,0 +1,1195 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forever Yours Grand Bouquet — Product Details</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'blush-pink': '#F4D9DC',
+        'warm-ivory': '#FAF6F0',
+        'cream-white': '#FFFDF9',
+        'muted-lavender': '#E3D9EB',
+        'sage-green': '#6B7F6E',
+        'champagne-gold': '#C8A96A',
+        'success': '#386A45',
+        'warning': '#8E6312',
+        'light-primary': '#703341',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8C4A58',
+        'light-on-primary-container': '#FFCBD3',
+        'light-secondary': '#506353',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D2E8D4',
+        'light-on-secondary-container': '#223427',
+        'light-tertiary': '#5A430E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F6D491',
+        'light-on-tertiary-container': '#261A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F3',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FDF9F3',
+        'light-surface-dim': '#DDDAD4',
+        'light-surface-bright': '#FFFDF9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3ED',
+        'light-surface-container': '#F1EDE7',
+        'light-surface-container-high': '#EBE8E2',
+        'light-surface-container-highest': '#E6E2DC',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#F4DDDF',
+        'light-on-surface-variant': '#524345',
+        'light-outline': '#857375',
+        'light-outline-variant': '#D7C1C4',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EA',
+        'light-inverse-primary': '#FFB2BF',
+        'dark-primary': '#FFB2BF',
+        'dark-on-primary': '#551D2B',
+        'dark-primary-container': '#8C4A58',
+        'dark-on-primary-container': '#FFCBD3',
+        'dark-secondary': '#B7CCB8',
+        'dark-on-secondary': '#223427',
+        'dark-secondary-container': '#384B3C',
+        'dark-on-secondary-container': '#D2E8D4',
+        'dark-tertiary': '#E3C281',
+        'dark-on-tertiary': '#402D00',
+        'dark-tertiary-container': '#735B24',
+        'dark-on-tertiary-container': '#FFEFD5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141310',
+        'dark-on-background': '#E6E2DC',
+        'dark-surface': '#141310',
+        'dark-surface-dim': '#141310',
+        'dark-surface-bright': '#3A3935',
+        'dark-surface-container-lowest': '#0F0E0B',
+        'dark-surface-container-low': '#1C1C18',
+        'dark-surface-container': '#20201C',
+        'dark-surface-container-high': '#2B2A26',
+        'dark-surface-container-highest': '#363531',
+        'dark-on-surface': '#E6E2DC',
+        'dark-surface-variant': '#524345',
+        'dark-on-surface-variant': '#D7C1C4',
+        'dark-outline': '#9F8C8E',
+        'dark-outline-variant': '#524345',
+        'dark-inverse-surface': '#E6E2DC',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#8C4A58',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-sm': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Gelasio"', 'sans-serif'],
+        'headline': ['"Gelasio"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- A. Announcement Bar -->
+  <div class="bg-light-primary text-light-on-primary px-gutter-md py-gutter-sm">
+    <div class="max-w-[1280px] mx-auto flex flex-wrap items-center justify-center gap-x-gutter-lg gap-y-gutter-xs text-center">
+      <span data-design-text-token="label-md" class="font-label text-label-md">Make Every Moment Bloom.</span>
+      <span aria-hidden="true" class="hidden sm:inline text-light-on-primary-container">•</span>
+      <span data-design-text-token="label-md" class="font-label text-label-md">Customized Floral Gifts Made With Love.</span>
+    </div>
+  </div>
+
+  <!-- B. Navigation Bar (Exact Shell Parity) -->
+  <header class="sticky top-0 z-30 bg-light-surface-bright border-b border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <a href="../forever-yours-homepage/ForeverYoursHomepage.html" class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">local_florist</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tracking-tight">Forever Yours</span>
+        </a>
+      </div>
+
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../forever-yours-homepage/ForeverYoursHomepage.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Home</a>
+        <a href="../shop-catalogue/ShopCatalogue.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-gutter-xs">Shop</a>
+        <a href="../forever-yours-homepage/ForeverYoursHomepage.html#categories" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Categories</a>
+        <a href="../customize-bouquet/CustomizeYourBouquet.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Customize Your Bouquet</a>
+        <a href="../forever-yours-homepage/ForeverYoursHomepage.html#why-forever-yours" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Our Story</a>
+        <a href="../contact-support/ForeverYoursContactSupport.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm">
+        <a href="../shop-catalogue/ShopCatalogue.html" aria-label="Search bouquets" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+        </a>
+        <button type="button" aria-label="Wishlist" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-0.5 -right-0.5 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-light-primary text-light-on-primary text-label-sm tabular-nums">1</span>
+        </button>
+        <a href="../cart-checkout/ForeverYoursCartCheckout.html" aria-label="Shopping bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span id="pdp-bag-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-0.5 -right-0.5 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-light-primary text-light-on-primary text-label-sm tabular-nums">2</span>
+        </a>
+        <a href="../my-account/ForeverYoursMyAccount.html" class="hidden sm:inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant px-gutter-md py-gutter-sm text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Login / My Account</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1280px] w-full mx-auto px-gutter-md lg:px-page-margin py-section-sm">
+    <!-- Breadcrumb -->
+    <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface-variant mb-gutter-lg">
+      <a href="../forever-yours-homepage/ForeverYoursHomepage.html" class="hover:text-light-primary">Home</a>
+      <span>/</span>
+      <a href="../shop-catalogue/ShopCatalogue.html" class="hover:text-light-primary">Luxury Bouquets</a>
+      <span>/</span>
+      <span class="text-light-on-surface">Forever Yours Grand Bouquet</span>
+    </nav>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- Left: Multiple Image Gallery -->
+      <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+        <div class="rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest p-gutter-sm">
+          <img id="pdp-main-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBs1u764HlNajOsmmqV8AcHRyQ_t2dkWmcUyEhTu_ISKJ-EyMb3vkiULFWVnanNqLRYRp2DKyX-8tY7TAU778nkEefjnHCsR6akikMhiZfx8ZMg9heoX1_Mco-SkBLBcNNsSq4O1MoSoiZnIEmYoqbjjG350CZ46qE0y1sVBQXWMGhFsdnPptMoZFHT0AI51ghrYc24RY4piAt2NOxXp3MsDbB2QBj4jL87tW2sSSoKo8CfGF4gIXK3mDYjIg" alt="Forever Yours Grand Bouquet" class="w-full h-[360px] sm:h-[460px] object-cover rounded-lg">
+        </div>
+        <div class="grid grid-cols-4 gap-gutter-sm">
+          <button type="button" onclick="setMainImg(this, &#39;../../images/prod_luxury_blush.jpg&#39;)" class="thumb-btn rounded-md border-2 border-light-primary overflow-hidden p-0.5 bg-light-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBs1u764HlNajOsmmqV8AcHRyQ_t2dkWmcUyEhTu_ISKJ-EyMb3vkiULFWVnanNqLRYRp2DKyX-8tY7TAU778nkEefjnHCsR6akikMhiZfx8ZMg9heoX1_Mco-SkBLBcNNsSq4O1MoSoiZnIEmYoqbjjG350CZ46qE0y1sVBQXWMGhFsdnPptMoZFHT0AI51ghrYc24RY4piAt2NOxXp3MsDbB2QBj4jL87tW2sSSoKo8CfGF4gIXK3mDYjIg" alt="Bouquet front view" class="w-full h-20 object-cover rounded-sm">
+          </button>
+          <button type="button" onclick="setMainImg(this, &#39;../../images/hero_bouquet.jpg&#39;)" class="thumb-btn rounded-md border border-light-outline-variant overflow-hidden p-0.5 bg-light-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtL3YaSIAcPjP7AJGREgPUXxx3v_4vqiGG7mZUamGL-6AV87WE-5oA-iSANH0kcicHkP2BgpDWdGaecK3iASTxO4UnQVV3YmS-rgmHzelriAuR8Sh986K9LBnd4sSa_-zxpJwgUTRUFUyS6p6ucB-GcGST3EwVEG7_KhpftTbY0W1KBRmv86jpIdgQX5H16x5ozkL_I2ILvu6rl1CblTCMmHT0dilSUTVYExyCTbnD-zfCfYHb9Q" alt="Korean wrapping detail" class="w-full h-20 object-cover rounded-sm">
+          </button>
+          <button type="button" onclick="setMainImg(this, &#39;../../images/cat_roses.jpg&#39;)" class="thumb-btn rounded-md border border-light-outline-variant overflow-hidden p-0.5 bg-light-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBw8hx32xdh3BxRSEdMDvTTXhurpFWRUeE9Im6RDBIbnqTGtz7ZsqTtPg3sKuvKPVnzUzXYkdxG8UyAS4NIiNSEkJIUJKNsvcq6MhQh2xZKi8MsoQrpqMFr4-oYWAdejdKIfEs1WUS1MKRx-Vzw1XGS-xNHKgfH9x46BHs0qR_a-wlM6utqgSyROygMKyVdNCfrrrQuBMJaJRea5TwNe1DdongQo8EkJmVcZdpxrq6lQsocVw" alt="Handcrafted rose petals" class="w-full h-20 object-cover rounded-sm">
+          </button>
+          <button type="button" onclick="setMainImg(this, &#39;../../images/gallery_making.jpg&#39;)" class="thumb-btn rounded-md border border-light-outline-variant overflow-hidden p-0.5 bg-light-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB3kMk-24RwlIAIWtxTRHRVK1CuFmTmnmKO-k2kosK2OnCuIcgQB6H8ey3-6uLVp2ejmTGW_lsQK2eI_qC-d47n3jRYsvyKfTfBdfz-ryKsKbmUkatAzt9M-kB54ZZVYkvx7xoV2u6-Bj7koUkiXFOsUZebx10A38l3zxd-O1p50_koiX2nkqs7Q1pABgyJXH_MeQAVb26CnGdzMd-RUeBnaqUDu7floqRJBxGIAeeaAXHzRRxukAovTg" alt="Studio crafting view" class="w-full h-20 object-cover rounded-sm">
+          </button>
+        </div>
+
+        <!-- Interactive Personalized Bouquet Preview -->
+        <div class="rounded-xl border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Your Personalized Bouquet Preview</span>
+            </div>
+            <span id="pdp-live-size-badge" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Luxury • 15 Stems</span>
+          </div>
+
+          <div id="pdp-bouquet-stage" class="relative rounded-lg bg-warm-ivory border border-light-outline-variant p-gutter-md flex flex-col sm:flex-row items-center gap-gutter-md transition-colors duration-state-change">
+            <div class="relative shrink-0">
+              <img id="pdp-live-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBs1u764HlNajOsmmqV8AcHRyQ_t2dkWmcUyEhTu_ISKJ-EyMb3vkiULFWVnanNqLRYRp2DKyX-8tY7TAU778nkEefjnHCsR6akikMhiZfx8ZMg9heoX1_Mco-SkBLBcNNsSq4O1MoSoiZnIEmYoqbjjG350CZ46qE0y1sVBQXWMGhFsdnPptMoZFHT0AI51ghrYc24RY4piAt2NOxXp3MsDbB2QBj4jL87tW2sSSoKo8CfGF4gIXK3mDYjIg" alt="Personalized bouquet preview" class="w-28 h-28 object-cover rounded-md border border-light-outline-variant">
+              <div id="pdp-live-ribbon" class="absolute inset-x-0 bottom-2 h-2.5 bg-champagne-gold rounded-b-sm"></div>
+            </div>
+            <div class="flex-1 flex flex-col gap-gutter-xs text-center sm:text-left">
+              <span id="pdp-live-palette" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Blush &amp; Ivory Palette</span>
+              <span id="pdp-live-wrap-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Romantic Sleeve • Ivory Matte Solid • Champagne Gold Satin</span>
+              <span id="pdp-live-delivery-desc" data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Arrives Dec 24, 2026 • Morning (9 AM – 1 PM)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Product Info & Actions -->
+      <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm border-b border-light-outline-variant pb-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">In Stock • Made to Order</span>
+            </span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">4.9 ★ (42 Reviews)</span>
+          </div>
+
+          <h1 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface">Forever Yours Grand Bouquet</h1>
+          <div class="flex flex-wrap items-baseline gap-gutter-sm">
+            <span id="pdp-price" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">₹2,199</span>
+            <span id="pdp-mrp" data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface-variant line-through tabular-nums">₹2,749</span>
+            <span id="pdp-discount" data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center rounded-full bg-light-tertiary-container text-light-tertiary px-gutter-sm py-gutter-xs font-label text-label-sm tabular-nums">20% OFF</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Inclusive of gift box &amp; keepsake card</span>
+          </div>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            An abundant handcrafted pipe-cleaner bouquet blending velvety blush roses, ivory tulips, and calming lavender sprigs—wrapped in layered Korean matte paper and tied with a champagne silk ribbon.
+          </p>
+        </div>
+
+        <!-- Size Options -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Select Bouquet Size</span>
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" onclick="selectPdpSize(this, 1299, 1599, 19, &#39;7 Stems&#39;)" class="pdp-size-btn rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm text-left">
+              <span class="block font-title text-title-md text-light-on-surface">Small</span>
+              <span class="block font-body text-body-sm text-light-on-surface-variant tabular-nums">7 Stems • ₹1,299</span>
+              <span class="block font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">₹1,599</span>
+            </button>
+            <button type="button" onclick="selectPdpSize(this, 1699, 2099, 19, &#39;10 Stems&#39;)" class="pdp-size-btn rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm text-left">
+              <span class="block font-title text-title-md text-light-on-surface">Medium</span>
+              <span class="block font-body text-body-sm text-light-on-surface-variant tabular-nums">10 Stems • ₹1,699</span>
+              <span class="block font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">₹2,099</span>
+            </button>
+            <button type="button" onclick="selectPdpSize(this, 2199, 2749, 20, &#39;15 Stems&#39;)" class="pdp-size-btn rounded-md border-2 border-light-primary bg-light-surface-variant p-gutter-sm text-left">
+              <span class="block font-title text-title-md text-light-on-surface">Luxury</span>
+              <span class="block font-body text-body-sm text-light-on-surface-variant tabular-nums">15 Stems • ₹2,199</span>
+              <span class="block font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">₹2,749</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Color Swatches -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Available Color Palettes</span>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <button type="button" onclick="selectPdpColor(this)" class="pdp-color-btn inline-flex items-center gap-gutter-xs rounded-full border-2 border-light-primary bg-light-surface-variant px-gutter-md py-gutter-xs text-label-md">
+              <span class="w-4 h-4 rounded-full bg-blush-pink border border-light-outline-variant"></span>
+              <span>Blush &amp; Ivory</span>
+            </button>
+            <button type="button" onclick="selectPdpColor(this)" class="pdp-color-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-xs text-label-md">
+              <span class="w-4 h-4 rounded-full bg-muted-lavender border border-light-outline-variant"></span>
+              <span>Lavender Mist</span>
+            </button>
+            <button type="button" onclick="selectPdpColor(this)" class="pdp-color-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-xs text-label-md">
+              <span class="w-4 h-4 rounded-full bg-champagne-gold border border-light-outline-variant"></span>
+              <span>Warm Champagne</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Cohesive Gift Customization & Packaging -->
+        <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Gift Customization &amp; Packaging</span>
+            <a href="#personalized-letter" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary hover:underline">Write Keepsake Letter ↓</a>
+          </div>
+
+          <!-- Occasion-Tailored Packaging Style -->
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Occasion Packaging Style</span>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-xs">
+              <button type="button" onclick="selectPdpOccasion(this, &#39;Romantic Sleeve&#39;)" class="pdp-occ-btn rounded-md border-2 border-light-primary bg-light-surface-variant px-gutter-sm py-gutter-xs text-left">
+                <span class="block font-label text-label-sm text-light-on-surface">Romantic</span>
+                <span class="block font-body text-body-sm text-light-on-surface-variant">Silk Sleeve</span>
+              </button>
+              <button type="button" onclick="selectPdpOccasion(this, &#39;Birthday Gift Box&#39;)" class="pdp-occ-btn rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-left">
+                <span class="block font-label text-label-sm text-light-on-surface">Birthday</span>
+                <span class="block font-body text-body-sm text-light-on-surface-variant">Ribbon Box</span>
+              </button>
+              <button type="button" onclick="selectPdpOccasion(this, &#39;Anniversary Keepsake&#39;)" class="pdp-occ-btn rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-left">
+                <span class="block font-label text-label-sm text-light-on-surface">Anniversary</span>
+                <span class="block font-body text-body-sm text-light-on-surface-variant">Gold Foil Box</span>
+              </button>
+              <button type="button" onclick="selectPdpOccasion(this, &#39;Everyday Minimal&#39;)" class="pdp-occ-btn rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-left">
+                <span class="block font-label text-label-sm text-light-on-surface">Just Because</span>
+                <span class="block font-body text-body-sm text-light-on-surface-variant">Korean Kraft</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Wrapping Paper Patterns & Ribbon Colors -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Wrapping Paper Pattern</span>
+              <div class="flex flex-wrap gap-gutter-xs">
+                <button type="button" onclick="selectPdpWrap(this, &#39;Ivory Matte Solid&#39;, &#39;bg-warm-ivory&#39;)" class="pdp-wrap-btn inline-flex items-center gap-gutter-xs rounded-full border-2 border-light-primary bg-light-surface-variant px-gutter-sm py-gutter-xs text-label-sm">
+                  <span class="w-3 h-3 rounded-full bg-warm-ivory border border-light-outline-variant"></span>
+                  <span>Ivory Matte</span>
+                </button>
+                <button type="button" onclick="selectPdpWrap(this, &#39;Blush Floral Print&#39;, &#39;bg-blush-pink&#39;)" class="pdp-wrap-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-label-sm">
+                  <span class="w-3 h-3 rounded-full bg-blush-pink border border-light-outline-variant"></span>
+                  <span>Blush Floral</span>
+                </button>
+                <button type="button" onclick="selectPdpWrap(this, &#39;Lavender Pinstripe&#39;, &#39;bg-muted-lavender&#39;)" class="pdp-wrap-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-label-sm">
+                  <span class="w-3 h-3 rounded-full bg-muted-lavender border border-light-outline-variant"></span>
+                  <span>Lavender Stripe</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Ribbon Color</span>
+              <div class="flex flex-wrap gap-gutter-xs">
+                <button type="button" onclick="selectPdpRibbon(this, &#39;Champagne Gold Satin&#39;, &#39;bg-champagne-gold&#39;)" class="pdp-ribbon-btn inline-flex items-center gap-gutter-xs rounded-full border-2 border-light-primary bg-light-surface-variant px-gutter-sm py-gutter-xs text-label-sm">
+                  <span class="w-3 h-3 rounded-full bg-champagne-gold border border-light-outline-variant"></span>
+                  <span>Champagne</span>
+                </button>
+                <button type="button" onclick="selectPdpRibbon(this, &#39;Burgundy Velvet&#39;, &#39;bg-light-primary&#39;)" class="pdp-ribbon-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-label-sm">
+                  <span class="w-3 h-3 rounded-full bg-light-primary border border-light-outline-variant"></span>
+                  <span>Burgundy</span>
+                </button>
+                <button type="button" onclick="selectPdpRibbon(this, &#39;Sage Botanical&#39;, &#39;bg-sage-green&#39;)" class="pdp-ribbon-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-label-sm">
+                  <span class="w-3 h-3 rounded-full bg-sage-green border border-light-outline-variant"></span>
+                  <span>Sage</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Greeting Card Style Selector -->
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Greeting Card Style</span>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <button type="button" onclick="selectPdpCardStyle(this, &#39;Forever Yours Keepsake Card&#39;)" class="pdp-card-btn inline-flex items-center gap-gutter-xs rounded-full border-2 border-light-primary bg-light-surface-variant px-gutter-sm py-gutter-xs text-label-sm">
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">mail</span>
+                <span>Keepsake Folded</span>
+              </button>
+              <button type="button" onclick="selectPdpCardStyle(this, &#39;Minimalist Linen Note&#39;)" class="pdp-card-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-label-sm">
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">edit_note</span>
+                <span>Minimalist Note</span>
+              </button>
+              <button type="button" onclick="selectPdpCardStyle(this, &#39;Botanical Pressed Card&#39;)" class="pdp-card-btn inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-label-sm">
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">eco</span>
+                <span>Botanical Pressed</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Custom Gift Message Input -->
+          <label class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Personalized Gift Message</span>
+              <span id="pdp-msg-count" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">45 / 180</span>
+            </div>
+            <textarea id="pdp-gift-msg" rows="2" maxlength="180" oninput="updatePdpPreview()" placeholder="Write a heartfelt note for your keepsake card..." class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">May these forever blooms brighten every day.</textarea>
+          </label>
+
+          <!-- Anonymous Gifting Toggle -->
+          <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">visibility_off</span>
+              <div>
+                <span data-design-text-token="title-md" class="block font-title text-title-md text-light-on-surface">Anonymous Gifting</span>
+                <span id="pdp-anon-note" data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">Hide sender details on the packing slip</span>
+              </div>
+            </div>
+            <button id="pdp-anon-toggle" type="button" role="switch" aria-checked="false" aria-label="Toggle Anonymous Gifting" onclick="toggleAnonymousGifting(this)" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer items-center rounded-full border border-light-outline-variant bg-light-surface-container transition-colors duration-state-change">
+              <span id="pdp-anon-knob" class="inline-block h-4 w-4 translate-x-1 rounded-full bg-light-on-surface-variant transition-transform duration-state-change"></span>
+            </button>
+          </div>
+
+          <!-- Interactive Packaging Preview -->
+          <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Live Packaging &amp; Card Preview</span>
+              <span id="pdp-pkg-summary" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Korean Ivory Matte • Champagne Gold Satin</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-center">
+              <div id="pdp-wrap-stage" class="sm:col-span-5 relative rounded-md bg-warm-ivory border border-light-outline-variant p-gutter-sm flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBs1u764HlNajOsmmqV8AcHRyQ_t2dkWmcUyEhTu_ISKJ-EyMb3vkiULFWVnanNqLRYRp2DKyX-8tY7TAU778nkEefjnHCsR6akikMhiZfx8ZMg9heoX1_Mco-SkBLBcNNsSq4O1MoSoiZnIEmYoqbjjG350CZ46qE0y1sVBQXWMGhFsdnPptMoZFHT0AI51ghrYc24RY4piAt2NOxXp3MsDbB2QBj4jL87tW2sSSoKo8CfGF4gIXK3mDYjIg" alt="Wrapped bouquet preview" class="w-24 h-24 object-cover rounded-sm border border-light-outline-variant">
+                <div id="pdp-ribbon-band" class="absolute inset-x-0 bottom-3 h-2.5 bg-champagne-gold opacity-90"></div>
+              </div>
+              <div class="sm:col-span-7 rounded-md bg-cream-white border border-champagne-gold p-gutter-md flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-xs text-light-primary">
+                  <div class="flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_florist</span>
+                    <span id="pdp-card-style-label" data-design-text-token="label-sm" class="font-label text-label-sm">Forever Yours Keepsake Card</span>
+                  </div>
+                  <span id="pdp-anon-badge" hidden data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Anonymous</span>
+                </div>
+                <p id="pdp-card-preview" class="font-headline text-body-md text-light-on-surface italic text-pretty">&#34;May these forever blooms brighten every day.&#34;</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Delivery Date & Time Slot Picker -->
+        <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">calendar_month</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Delivery Date &amp; Time Slot</span>
+            </div>
+            <span id="pdp-delivery-summary" data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Dec 24, 2026 • Morning</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Select Delivery Date</span>
+              <input id="pdp-delivery-date" type="date" value="2026-12-24" min="2026-12-23" onchange="updateDeliverySummary()" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+            </label>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Preferred Window</span>
+              <div class="grid grid-cols-3 gap-gutter-xs">
+                <button type="button" onclick="selectDeliverySlot(this, &#39;Morning (9 AM – 1 PM)&#39;)" class="pdp-slot-btn rounded-md border-2 border-light-primary bg-light-surface-variant px-gutter-xs py-gutter-sm text-center">
+                  <span class="block font-label text-label-sm text-light-on-surface">Morning</span>
+                  <span class="block font-body text-body-sm text-light-on-surface-variant">9–1 PM</span>
+                </button>
+                <button type="button" onclick="selectDeliverySlot(this, &#39;Afternoon (1 PM – 5 PM)&#39;)" class="pdp-slot-btn rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-xs py-gutter-sm text-center">
+                  <span class="block font-label text-label-sm text-light-on-surface">Afternoon</span>
+                  <span class="block font-body text-body-sm text-light-on-surface-variant">1–5 PM</span>
+                </button>
+                <button type="button" onclick="selectDeliverySlot(this, &#39;Evening (5 PM – 9 PM)&#39;)" class="pdp-slot-btn rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-xs py-gutter-sm text-center">
+                  <span class="block font-label text-label-sm text-light-on-surface">Evening</span>
+                  <span class="block font-body text-body-sm text-light-on-surface-variant">5–9 PM</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quantity + Actions -->
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-md">
+            <div class="inline-flex items-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs gap-gutter-md">
+              <button type="button" onclick="adjustPdpQty(-1)" aria-label="Decrease quantity" class="w-8 h-8 rounded-full hover:bg-light-surface-variant flex items-center justify-center">-</button>
+              <span id="pdp-qty" class="font-title text-title-md tabular-nums">1</span>
+              <button type="button" onclick="adjustPdpQty(1)" aria-label="Increase quantity" class="w-8 h-8 rounded-full hover:bg-light-surface-variant flex items-center justify-center">+</button>
+            </div>
+            <button type="button" onclick="addPdpToCart()" class="flex-1 rounded-full bg-light-primary text-light-on-primary py-gutter-md px-gutter-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Add to Cart</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+            <a href="../cart-checkout/ForeverYoursCartCheckout.html" class="inline-flex items-center justify-center rounded-full border border-light-primary text-light-primary py-gutter-sm px-gutter-md hover:bg-light-surface-variant transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Buy Now</span>
+            </a>
+            <a href="../customize-bouquet/CustomizeYourBouquet.html" class="inline-flex items-center justify-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface py-gutter-sm px-gutter-md hover:bg-light-surface-variant transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Customize This Product</span>
+            </a>
+          </div>
+          <p id="pdp-feedback" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-success">Added to your shopping bag.</p>
+        </div>
+
+        <!-- Specifications -->
+        <dl class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md grid grid-cols-2 gap-gutter-md text-body-sm">
+          <div>
+            <dt class="text-light-on-surface-variant">Flower Type</dt>
+            <dd class="font-title text-light-on-surface">Roses, Tulips &amp; Lavender</dd>
+          </div>
+          <div>
+            <dt class="text-light-on-surface-variant">Number of Flowers</dt>
+            <dd id="pdp-stems" class="font-title text-light-on-surface">15 Stems</dd>
+          </div>
+          <div>
+            <dt class="text-light-on-surface-variant">Packaging</dt>
+            <dd class="font-title text-light-on-surface">Korean Matte Wrap &amp; Gift Box</dd>
+          </div>
+          <div>
+            <dt class="text-light-on-surface-variant">Preparation &amp; Delivery</dt>
+            <dd class="font-title text-light-on-surface">5 to 6 working days (Pan-India)</dd>
+          </div>
+          <div class="col-span-2 pt-gutter-xs border-t border-light-outline-variant">
+            <dt class="text-light-on-surface-variant">Return &amp; Refund Policy</dt>
+            <dd class="font-title text-light-on-surface">No Return / No Exchange • Continuous unboxing video mandatory to accept any refund/damage claim</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+
+    <!-- Personalized Keepsake Letter Studio -->
+    <section id="personalized-letter" class="mt-section pt-section-sm border-t border-light-outline-variant flex flex-col gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Bespoke Stationery</span>
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Personalized Keepsake Letter</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Select a signature stationery template and watch your letter come to life in real time.</p>
+      </div>
+
+      <!-- Template Selector Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+        <button type="button" onclick="selectLetterTemplate(this, &#39;romantic&#39;)" class="letter-tpl-btn rounded-lg border-2 border-light-primary bg-light-surface-variant p-gutter-md text-left flex items-start gap-gutter-md transition-colors duration-state-change">
+          <span class="w-10 h-10 rounded-full bg-blush-pink border border-light-primary flex items-center justify-center shrink-0 text-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+          </span>
+          <div>
+            <span data-design-text-token="title-md" class="block font-title text-title-md text-light-on-surface">Classic Romantic</span>
+            <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">Blush cotton mat with deep rose serif script</span>
+          </div>
+        </button>
+
+        <button type="button" onclick="selectLetterTemplate(this, &#39;floral&#39;)" class="letter-tpl-btn rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md text-left flex items-start gap-gutter-md transition-colors duration-state-change">
+          <span class="w-10 h-10 rounded-full bg-light-secondary-container border border-sage-green flex items-center justify-center shrink-0 text-light-secondary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_florist</span>
+          </span>
+          <div>
+            <span data-design-text-token="title-md" class="block font-title text-title-md text-light-on-surface">Floral Botanical</span>
+            <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">Sage botanical frame on warm ivory linen</span>
+          </div>
+        </button>
+
+        <button type="button" onclick="selectLetterTemplate(this, &#39;vintage&#39;)" class="letter-tpl-btn rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md text-left flex items-start gap-gutter-md transition-colors duration-state-change">
+          <span class="w-10 h-10 rounded-full bg-warm-ivory border border-champagne-gold flex items-center justify-center shrink-0 text-light-tertiary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+          </span>
+          <div>
+            <span data-design-text-token="title-md" class="block font-title text-title-md text-light-on-surface">Vintage Gold</span>
+            <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">Antique champagne gold border &amp; crest</span>
+          </div>
+        </button>
+      </div>
+
+      <!-- Composer + Live Stationery Preview -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Real-Time Composer -->
+        <div class="lg:col-span-6 rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Compose Your Letter</span>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <button type="button" onclick="fillLetterPreset(&#39;anniversary&#39;)" class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-label-sm text-light-on-surface hover:bg-light-surface-variant">Anniversary</button>
+              <button type="button" onclick="fillLetterPreset(&#39;birthday&#39;)" class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-label-sm text-light-on-surface hover:bg-light-surface-variant">Birthday</button>
+              <button type="button" onclick="fillLetterPreset(&#39;gratitude&#39;)" class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-label-sm text-light-on-surface hover:bg-light-surface-variant">Just Because</button>
+            </div>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Salutation</span>
+            <input id="letter-salutation" type="text" oninput="updateLetterPreview()" value="Dearest Ananya," class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Letter Message</span>
+              <span id="letter-char-count" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">128 / 400</span>
+            </div>
+            <textarea id="letter-body" rows="4" maxlength="400" oninput="updateLetterPreview()" placeholder="Write your personal letter here..." class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">Just like these handcrafted blooms, my gratitude for every quiet moment we share will never fade. Wishing you endless warmth.</textarea>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Closing &amp; Signature</span>
+            <input id="letter-closing" type="text" oninput="updateLetterPreview()" value="Forever yours, Kabir" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+          </label>
+
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-xs">
+            <p id="letter-saved-msg" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-success">Letter saved and paired with your bouquet.</p>
+            <button type="button" onclick="saveLetterNote()" class="rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm hover:bg-light-primary-container transition-colors duration-state-change ml-auto">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Include Letter With Bouquet</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Live Stationery Preview -->
+        <div id="letter-mat" class="lg:col-span-6 rounded-xl bg-blush-pink border border-light-primary p-gutter-lg transition-colors duration-state-change">
+          <div id="letter-sheet" class="rounded-lg bg-cream-white border border-light-primary p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+              <div id="letter-crest" class="flex items-center gap-gutter-xs text-light-primary">
+                <span id="letter-crest-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+                <span id="letter-tpl-label" data-design-text-token="label-md" class="font-label text-label-md tracking-wide uppercase">Classic Romantic</span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Forever Yours Stationery</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md min-h-40">
+              <p id="preview-salutation" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Dearest Ananya,</p>
+              <p id="preview-body" data-design-text-token="body-lg" class="font-headline text-body-lg text-light-on-surface italic leading-relaxed text-pretty">Just like these handcrafted blooms, my gratitude for every quiet moment we share will never fade. Wishing you endless warmth.</p>
+            </div>
+
+            <div class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-md">
+              <p id="preview-closing" data-design-text-token="title-md" class="font-headline text-title-md text-light-primary">Forever yours, Kabir</p>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Wax-Sealed Envelope</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Photo & Video Reviews + Post-Delivery Feedback Flow -->
+    <section id="verified-reviews" class="mt-section pt-section-sm border-t border-light-outline-variant flex flex-col gap-gutter-xl">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Verified Keepsake Stories</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Customer Feedback &amp; Reviews</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">4.9 ★ average across 42 verified deliveries • Customer photos &amp; unboxing videos.</p>
+        </div>
+        <a href="#post-delivery-review" class="inline-flex items-center gap-gutter-xs rounded-full border border-light-primary text-light-primary px-gutter-lg py-gutter-sm hover:bg-light-surface-variant transition-colors duration-state-change self-start sm:self-auto">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">video_call</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Add Photo or Video Review</span>
+        </a>
+      </div>
+
+      <!-- Review Media Filter Pills -->
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <button type="button" onclick="filterReviews(&#39;all&#39;, this)" class="rev-filter-btn rounded-full border-2 border-light-primary bg-light-surface-variant px-gutter-md py-gutter-xs font-label text-label-md text-light-on-surface">All Reviews</button>
+        <button type="button" onclick="filterReviews(&#39;photo&#39;, this)" class="rev-filter-btn rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-xs font-label text-label-md text-light-on-surface-variant">With Photos</button>
+        <button type="button" onclick="filterReviews(&#39;video&#39;, this)" class="rev-filter-btn rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-xs font-label text-label-md text-light-on-surface-variant">With Videos</button>
+      </div>
+
+      <!-- Verified Photo & Video Reviews Grid -->
+      <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+        <article data-media="photo" class="review-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtL3YaSIAcPjP7AJGREgPUXxx3v_4vqiGG7mZUamGL-6AV87WE-5oA-iSANH0kcicHkP2BgpDWdGaecK3iASTxO4UnQVV3YmS-rgmHzelriAuR8Sh986K9LBnd4sSa_-zxpJwgUTRUFUyS6p6ucB-GcGST3EwVEG7_KhpftTbY0W1KBRmv86jpIdgQX5H16x5ozkL_I2ILvu6rl1CblTCMmHT0dilSUTVYExyCTbnD-zfCfYHb9Q" alt="Verified customer bouquet photo by Rhea Kapoor" class="w-full h-48 object-cover rounded-md border border-light-outline-variant">
+            <span data-design-text-token="label-sm" class="absolute bottom-2 left-2 inline-flex items-center gap-1 rounded-full bg-light-surface-bright/95 text-light-on-surface px-gutter-sm py-0.5 font-label text-label-sm border border-light-outline-variant">
+              <span class="material-symbols-outlined text-[14px] text-light-primary" aria-hidden="true">photo_camera</span>
+              <span>Photo</span>
+            </span>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs">
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">verified</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Verified Delivery</span>
+            </span>
+            <span class="font-label text-label-md text-light-tertiary">★★★★★</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">&#34;The Korean ivory wrap and handwritten note arrived in pristine condition. It sits on my desk every single day.&#34;</p>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant mt-auto">Rhea Kapoor • Mumbai</span>
+        </article>
+
+        <article data-media="photo" class="review-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCZ1HfTnaqDcEn6F_-h1OvCuHayZQS9kAbOGyuCZhC6Url1APPXHT-oKUjxB8_PWMylZ3nf10LvkrQEWmUGD7VGjJi6X5M7LmfJY3FXmatUqFgUUMTylBzZ7RC31i2u9dgSeMWMDpV48l6JY-Mz-RN2voXvZN7LPIEQ8myz0WGZFBWHZs20cDK2vDZCaNZfj2-SyQ18-Xb5r-dWj_JNg5jmCTW-ZCs6koVvDK9fy0eOKrRXQ" alt="Verified customer bouquet photo by Kabir and Diya" class="w-full h-48 object-cover rounded-md border border-light-outline-variant">
+            <span data-design-text-token="label-sm" class="absolute bottom-2 left-2 inline-flex items-center gap-1 rounded-full bg-light-surface-bright/95 text-light-on-surface px-gutter-sm py-0.5 font-label text-label-sm border border-light-outline-variant">
+              <span class="material-symbols-outlined text-[14px] text-light-primary" aria-hidden="true">photo_camera</span>
+              <span>Photo</span>
+            </span>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs">
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">verified</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Verified Delivery</span>
+            </span>
+            <span class="font-label text-label-md text-light-tertiary">★★★★★</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">&#34;Gifted this for our anniversary with blush silk tissue. Looks even more delicate in person than in photos.&#34;</p>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant mt-auto">Kabir &amp; Diya • Bengaluru</span>
+        </article>
+
+        <article data-media="video" class="review-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBw8hx32xdh3BxRSEdMDvTTXhurpFWRUeE9Im6RDBIbnqTGtz7ZsqTtPg3sKuvKPVnzUzXYkdxG8UyAS4NIiNSEkJIUJKNsvcq6MhQh2xZKi8MsoQrpqMFr4-oYWAdejdKIfEs1WUS1MKRx-Vzw1XGS-xNHKgfH9x46BHs0qR_a-wlM6utqgSyROygMKyVdNCfrrrQuBMJaJRea5TwNe1DdongQo8EkJmVcZdpxrq6lQsocVw" alt="Verified customer unboxing video by Meera Nair" class="w-full h-48 object-cover rounded-md border border-light-outline-variant">
+            <span data-design-text-token="label-sm" class="absolute bottom-2 left-2 inline-flex items-center gap-1 rounded-full bg-light-surface-bright/95 text-light-primary border border-light-outline-variant px-gutter-sm py-0.5 font-label text-label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">play_circle</span>
+              <span>Unboxing Video • 0:24</span>
+            </span>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs">
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">verified</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Verified Delivery</span>
+            </span>
+            <span class="font-label text-label-md text-light-tertiary">★★★★★</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">&#34;Recorded our unboxing video right on arrival—the satin ribbon and petals were packed so securely. Truly a keepsake worth cherishing.&#34;</p>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant mt-auto">Meera Nair • New Delhi</span>
+        </article>
+      </div>
+
+      <!-- Post-Delivery Photo & Video Review Prompt -->
+      <div id="post-delivery-review" class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs self-start">
+            <span class="material-symbols-outlined text-label-md" aria-hidden="true">rate_review</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Customer Feedback &amp; Reviews</span>
+          </span>
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Share Your Feedback, Photos &amp; Videos</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Verify your order ID and upload photos or a short unboxing video of your delivered keepsake to receive a Verified Delivery badge on your review.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Your Name</span>
+              <input id="rev-author-name" type="text" placeholder="e.g., Ananya M." value="Ananya Mehta" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Delivered Order ID</span>
+              <input id="rev-order-id" type="text" placeholder="e.g., FY-84920" value="FY-84920" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface">
+            </label>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Your Rating</span>
+              <div id="rev-stars" class="flex items-center gap-gutter-xs h-10">
+                <button type="button" onclick="setReviewRating(1)" class="rev-star text-headline-sm text-light-tertiary" aria-label="1 star">★</button>
+                <button type="button" onclick="setReviewRating(2)" class="rev-star text-headline-sm text-light-tertiary" aria-label="2 stars">★</button>
+                <button type="button" onclick="setReviewRating(3)" class="rev-star text-headline-sm text-light-tertiary" aria-label="3 stars">★</button>
+                <button type="button" onclick="setReviewRating(4)" class="rev-star text-headline-sm text-light-tertiary" aria-label="4 stars">★</button>
+                <button type="button" onclick="setReviewRating(5)" class="rev-star text-headline-sm text-light-tertiary" aria-label="5 stars">★</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Photo & Video Upload Dropzone -->
+          <label class="rounded-lg border-2 border-dashed border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-md cursor-pointer hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">perm_media</span>
+              <div>
+                <span data-design-text-token="title-md" class="block font-title text-title-md text-light-on-surface">Upload Photos &amp; Videos</span>
+                <span id="rev-file-name" data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">JPG, PNG, MP4, MOV • Share unboxing or display (up to 5 files)</span>
+              </div>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary rounded-full border border-light-primary px-gutter-md py-gutter-xs whitespace-nowrap">Add Photos / Video</span>
+            <input id="rev-media-input" type="file" accept="image/*,video/*" multiple onchange="handleReviewMedia(this)" class="sr-only">
+          </label>
+          <div id="rev-media-preview" hidden class="flex flex-wrap gap-gutter-sm"></div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Your Feedback &amp; Experience</span>
+            <textarea id="rev-text" rows="2" placeholder="Share how your bouquet looked on arrival, wrapping quality, or gifting reaction..." class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface"></textarea>
+          </label>
+
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <p id="rev-status" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-success">Thank you! Your feedback &amp; media review has been added below.</p>
+            <button type="button" onclick="submitMediaReview()" class="rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm hover:bg-light-primary-container transition-colors duration-state-change ml-auto">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Submit Feedback &amp; Review</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- K. Footer (Exact Shell Parity) -->
+  <footer id="footer" class="bg-light-surface-container border-t border-light-outline-variant py-section-sm mt-section-sm">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Forever Yours</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Handcrafted pipe-cleaner floral keepsakes designed to turn meaningful emotions into lasting gifts.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Explore</h3>
+        <ul class="flex flex-col gap-gutter-xs text-body-md text-light-on-surface-variant">
+          <li><a href="../forever-yours-homepage/ForeverYoursHomepage.html#why-forever-yours" class="hover:text-light-primary">About Forever Yours</a></li>
+          <li><a href="../shop-catalogue/ShopCatalogue.html" class="hover:text-light-primary">Shop</a></li>
+          <li><a href="../customize-bouquet/CustomizeYourBouquet.html" class="hover:text-light-primary">Customization</a></li>
+          <li><a href="../contact-support/ForeverYoursContactSupport.html" class="hover:text-light-primary">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Customer Care</h3>
+        <ul class="flex flex-col gap-gutter-xs text-body-md text-light-on-surface-variant">
+          <li><a href="../contact-support/ForeverYoursContactSupport.html" class="hover:text-light-primary">FAQs</a></li>
+          <li><a href="../order-tracking/ForeverYoursOrderTracking.html" class="hover:text-light-primary">Order Tracking</a></li>
+          <li><a href="../contact-support/ForeverYoursContactSupport.html" class="hover:text-light-primary">Return and Refund Policy</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Connect</h3>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Instagram: @foreveryours.studio</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">care@foreveryours.in</p>
+      </div>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="f5fe8ae8a982b264===../../images/prod_luxury_blush.jpg">
+    let qty = 1;
+    function setMainImg(btn, src) {
+      document.getElementById('pdp-main-img').src = src;
+      document.getElementById('pdp-live-img').src = src;
+      document.querySelectorAll('.thumb-btn').forEach(b => {
+        b.classList.remove('border-2', 'border-light-primary');
+        b.classList.add('border', 'border-light-outline-variant');
+      });
+      btn.classList.add('border-2', 'border-light-primary');
+      btn.classList.remove('border', 'border-light-outline-variant');
+    }
+    function selectPdpSize(btn, price, mrp, discountPct, stems) {
+      document.querySelectorAll('.pdp-size-btn').forEach(b => {
+        b.classList.remove('border-2', 'border-light-primary', 'bg-light-surface-variant');
+        b.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-low');
+      });
+      btn.classList.add('border-2', 'border-light-primary', 'bg-light-surface-variant');
+      btn.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-low');
+      document.getElementById('pdp-price').textContent = '₹' + price.toLocaleString('en-IN');
+      document.getElementById('pdp-mrp').textContent = '₹' + mrp.toLocaleString('en-IN');
+      document.getElementById('pdp-discount').textContent = discountPct + '% OFF';
+      document.getElementById('pdp-stems').textContent = stems;
+      const sizeName = btn.querySelector('span')?.textContent?.trim() || 'Custom';
+      document.getElementById('pdp-live-size-badge').textContent = sizeName + ' • ' + stems;
+    }
+    function selectPdpColor(btn) {
+      document.querySelectorAll('.pdp-color-btn').forEach(b => {
+        b.classList.remove('border-2', 'border-light-primary', 'bg-light-surface-variant');
+        b.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-low');
+      });
+      btn.classList.add('border-2', 'border-light-primary', 'bg-light-surface-variant');
+      btn.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-low');
+      const paletteName = btn.querySelectorAll('span')[1]?.textContent?.trim() || 'Blush & Ivory';
+      document.getElementById('pdp-live-palette').textContent = paletteName + ' Palette';
+    }
+    function adjustPdpQty(delta) {
+      qty = Math.max(1, qty + delta);
+      document.getElementById('pdp-qty').textContent = qty;
+    }
+    function addPdpToCart() {
+      const el = document.getElementById('pdp-bag-count');
+      el.textContent = parseInt(el.textContent || '0', 10) + qty;
+      document.getElementById('pdp-feedback').hidden = false;
+    }
+
+    let pdpOccasionLabel = 'Romantic Sleeve';
+    let pdpWrapLabel = 'Ivory Matte Solid';
+    let pdpRibbonLabel = 'Champagne Gold Satin';
+    let pdpSlotLabel = 'Morning (9 AM – 1 PM)';
+    const pdpWrapClasses = ['bg-warm-ivory', 'bg-blush-pink', 'bg-muted-lavender'];
+    const pdpRibbonClasses = ['bg-champagne-gold', 'bg-light-primary', 'bg-sage-green'];
+
+    function selectPdpOccasion(btn, label) {
+      document.querySelectorAll('.pdp-occ-btn').forEach(b => {
+        b.classList.remove('border-2', 'border-light-primary', 'bg-light-surface-variant');
+        b.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+      });
+      btn.classList.add('border-2', 'border-light-primary', 'bg-light-surface-variant');
+      btn.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+      pdpOccasionLabel = label;
+      updatePdpPreview();
+    }
+
+    function selectPdpWrap(btn, label, bgClass) {
+      document.querySelectorAll('.pdp-wrap-btn').forEach(b => {
+        b.classList.remove('border-2', 'border-light-primary', 'bg-light-surface-variant');
+        b.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+      });
+      btn.classList.add('border-2', 'border-light-primary', 'bg-light-surface-variant');
+      btn.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+      const stage = document.getElementById('pdp-wrap-stage');
+      const bouquetStage = document.getElementById('pdp-bouquet-stage');
+      pdpWrapClasses.forEach(c => { stage.classList.remove(c); bouquetStage.classList.remove(c); });
+      stage.classList.add(bgClass);
+      bouquetStage.classList.add(bgClass);
+      pdpWrapLabel = label;
+      updatePdpPreview();
+    }
+
+    function selectPdpRibbon(btn, label, bgClass) {
+      document.querySelectorAll('.pdp-ribbon-btn').forEach(b => {
+        b.classList.remove('border-2', 'border-light-primary', 'bg-light-surface-variant');
+        b.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+      });
+      btn.classList.add('border-2', 'border-light-primary', 'bg-light-surface-variant');
+      btn.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+      const band = document.getElementById('pdp-ribbon-band');
+      const liveRibbon = document.getElementById('pdp-live-ribbon');
+      pdpRibbonClasses.forEach(c => { band.classList.remove(c); liveRibbon.classList.remove(c); });
+      band.classList.add(bgClass);
+      liveRibbon.classList.add(bgClass);
+      pdpRibbonLabel = label;
+      updatePdpPreview();
+    }
+
+    function selectPdpCardStyle(btn, label) {
+      document.querySelectorAll('.pdp-card-btn').forEach(b => {
+        b.classList.remove('border-2', 'border-light-primary', 'bg-light-surface-variant');
+        b.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+      });
+      btn.classList.add('border-2', 'border-light-primary', 'bg-light-surface-variant');
+      btn.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+      document.getElementById('pdp-card-style-label').textContent = label;
+    }
+
+    function toggleAnonymousGifting(btn) {
+      const isAnon = btn.getAttribute('aria-checked') === 'true';
+      const next = !isAnon;
+      btn.setAttribute('aria-checked', String(next));
+      const knob = document.getElementById('pdp-anon-knob');
+      const note = document.getElementById('pdp-anon-note');
+      const badge = document.getElementById('pdp-anon-badge');
+      if (next) {
+        btn.classList.remove('bg-light-surface-container');
+        btn.classList.add('bg-light-primary');
+        knob.classList.remove('translate-x-1', 'bg-light-on-surface-variant');
+        knob.classList.add('translate-x-6', 'bg-light-on-primary');
+        note.textContent = 'Sender details will be hidden on the packing slip';
+        badge.hidden = false;
+      } else {
+        btn.classList.add('bg-light-surface-container');
+        btn.classList.remove('bg-light-primary');
+        knob.classList.add('translate-x-1', 'bg-light-on-surface-variant');
+        knob.classList.remove('translate-x-6', 'bg-light-on-primary');
+        note.textContent = 'Hide sender details on the packing slip';
+        badge.hidden = true;
+      }
+    }
+
+    function selectDeliverySlot(btn, slotLabel) {
+      document.querySelectorAll('.pdp-slot-btn').forEach(b => {
+        b.classList.remove('border-2', 'border-light-primary', 'bg-light-surface-variant');
+        b.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+      });
+      btn.classList.add('border-2', 'border-light-primary', 'bg-light-surface-variant');
+      btn.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+      pdpSlotLabel = slotLabel;
+      updateDeliverySummary();
+    }
+
+    function updateDeliverySummary() {
+      const raw = document.getElementById('pdp-delivery-date').value;
+      let formatted = 'Dec 24, 2026';
+      if (raw) {
+        const d = new Date(raw + 'T00:00:00');
+        formatted = d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+      }
+      const shortSlot = pdpSlotLabel.split(' ')[0];
+      document.getElementById('pdp-delivery-summary').textContent = formatted + ' • ' + shortSlot;
+      document.getElementById('pdp-live-delivery-desc').textContent = 'Arrives ' + formatted + ' • ' + pdpSlotLabel;
+    }
+
+    function updatePdpPreview() {
+      const msg = document.getElementById('pdp-gift-msg').value;
+      document.getElementById('pdp-msg-count').textContent = msg.length + ' / 180';
+      document.getElementById('pdp-card-preview').textContent = msg.trim() ? '"' + msg.trim() + '"' : '"Your personalized keepsake message will appear here."';
+      const summary = pdpOccasionLabel + ' • ' + pdpWrapLabel + ' • ' + pdpRibbonLabel;
+      document.getElementById('pdp-pkg-summary').textContent = summary;
+      document.getElementById('pdp-live-wrap-desc').textContent = summary;
+    }
+
+    const letterThemes = {
+      romantic: {
+        matBg: 'bg-blush-pink',
+        matBorder: 'border-light-primary',
+        sheetBorder: 'border-light-primary',
+        accent: 'text-light-primary',
+        icon: 'favorite',
+        label: 'Classic Romantic'
+      },
+      floral: {
+        matBg: 'bg-light-secondary-container',
+        matBorder: 'border-sage-green',
+        sheetBorder: 'border-sage-green',
+        accent: 'text-light-secondary',
+        icon: 'local_florist',
+        label: 'Floral Botanical'
+      },
+      vintage: {
+        matBg: 'bg-warm-ivory',
+        matBorder: 'border-champagne-gold',
+        sheetBorder: 'border-champagne-gold',
+        accent: 'text-light-tertiary',
+        icon: 'auto_awesome',
+        label: 'Vintage Gold'
+      }
+    };
+
+    function selectLetterTemplate(btn, tplKey) {
+      document.querySelectorAll('.letter-tpl-btn').forEach(b => {
+        b.classList.remove('border-2', 'border-light-primary', 'bg-light-surface-variant');
+        b.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+      });
+      btn.classList.add('border-2', 'border-light-primary', 'bg-light-surface-variant');
+      btn.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+
+      const theme = letterThemes[tplKey];
+      const mat = document.getElementById('letter-mat');
+      const sheet = document.getElementById('letter-sheet');
+      const crest = document.getElementById('letter-crest');
+      const closing = document.getElementById('preview-closing');
+
+      ['bg-blush-pink', 'bg-light-secondary-container', 'bg-warm-ivory', 'border-light-primary', 'border-sage-green', 'border-champagne-gold'].forEach(c => {
+        mat.classList.remove(c);
+        sheet.classList.remove(c);
+      });
+      ['text-light-primary', 'text-light-secondary', 'text-light-tertiary'].forEach(c => {
+        crest.classList.remove(c);
+        closing.classList.remove(c);
+      });
+
+      mat.classList.add(theme.matBg, theme.matBorder);
+      sheet.classList.add(theme.sheetBorder);
+      crest.classList.add(theme.accent);
+      closing.classList.add(theme.accent);
+      document.getElementById('letter-crest-icon').textContent = theme.icon;
+      document.getElementById('letter-tpl-label').textContent = theme.label;
+    }
+
+    function fillLetterPreset(preset) {
+      const presets = {
+        anniversary: {
+          salutation: 'My Dearest,',
+          body: 'Another year of laughter, quiet mornings, and unforgettable memories. Just like these blooms, my love for you never fades.',
+          closing: 'Always yours, Kabir'
+        },
+        birthday: {
+          salutation: 'Happy Birthday, Ananya!',
+          body: 'May your year ahead be filled with soft mornings, gentle joys, and moments worth keeping forever.',
+          closing: 'With warmest wishes, Meera'
+        },
+        gratitude: {
+          salutation: 'Dear Friend,',
+          body: 'A small keepsake to thank you for always showing up with kindness and warmth. Hope these blooms brighten your desk.',
+          closing: 'Gratefully yours, Rhea'
+        }
+      };
+      const p = presets[preset];
+      if (!p) return;
+      document.getElementById('letter-salutation').value = p.salutation;
+      document.getElementById('letter-body').value = p.body;
+      document.getElementById('letter-closing').value = p.closing;
+      updateLetterPreview();
+    }
+
+    function updateLetterPreview() {
+      const sal = document.getElementById('letter-salutation').value;
+      const body = document.getElementById('letter-body').value;
+      const closing = document.getElementById('letter-closing').value;
+      document.getElementById('letter-char-count').textContent = body.length + ' / 400';
+      document.getElementById('preview-salutation').textContent = sal.trim() || 'Dear Recipient,';
+      document.getElementById('preview-body').textContent = body.trim() || 'Your personalized letter message will appear here in real time.';
+      document.getElementById('preview-closing').textContent = closing.trim() || 'With love,';
+    }
+
+    function saveLetterNote() {
+      document.getElementById('letter-saved-msg').hidden = false;
+    }
+
+    let selectedReviewStars = 5;
+    let selectedReviewMedia = [];
+
+    function filterReviews(type, btn) {
+      document.querySelectorAll('.rev-filter-btn').forEach(b => {
+        b.classList.remove('border-2', 'border-light-primary', 'bg-light-surface-variant', 'text-light-on-surface');
+        b.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-low', 'text-light-on-surface-variant');
+      });
+      btn.classList.add('border-2', 'border-light-primary', 'bg-light-surface-variant', 'text-light-on-surface');
+      btn.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-low', 'text-light-on-surface-variant');
+      document.querySelectorAll('.review-card').forEach(card => {
+        const media = card.getAttribute('data-media') || 'photo';
+        card.style.display = (type === 'all' || media === type) ? '' : 'none';
+      });
+    }
+
+    function setReviewRating(stars) {
+      selectedReviewStars = stars;
+      document.querySelectorAll('.rev-star').forEach((btn, idx) => {
+        if (idx < stars) {
+          btn.classList.add('text-light-tertiary');
+          btn.classList.remove('text-light-outline-variant');
+        } else {
+          btn.classList.remove('text-light-tertiary');
+          btn.classList.add('text-light-outline-variant');
+        }
+      });
+    }
+
+    function handleReviewMedia(input) {
+      const files = Array.from(input.files || []).slice(0, 5);
+      selectedReviewMedia = files.map(f => ({
+        name: f.name,
+        isVideo: f.type.startsWith('video/'),
+        url: URL.createObjectURL(f)
+      }));
+      const preview = document.getElementById('rev-media-preview');
+      preview.innerHTML = '';
+      if (selectedReviewMedia.length === 0) {
+        preview.hidden = true;
+        document.getElementById('rev-file-name').textContent = 'JPG, PNG, MP4, MOV • Share unboxing or display (up to 5 files)';
+        return;
+      }
+      document.getElementById('rev-file-name').textContent = selectedReviewMedia.length + ' file(s) selected: ' + selectedReviewMedia.map(m => m.name).join(', ');
+      selectedReviewMedia.forEach(m => {
+        const chip = document.createElement('div');
+        chip.className = 'inline-flex items-center gap-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-1 text-body-sm text-light-on-surface';
+        chip.innerHTML = `<span class="material-symbols-outlined text-[16px] text-light-primary">${m.isVideo ? 'videocam' : 'image'}</span><span class="max-w-[140px] truncate">${m.name}</span>`;
+        preview.appendChild(chip);
+      });
+      preview.hidden = false;
+    }
+
+    function submitMediaReview() {
+      const author = (document.getElementById('rev-author-name').value || 'Ananya Mehta').trim();
+      const text = (document.getElementById('rev-text').value || 'Loved the handcrafted bouquet and packaging!').trim();
+      const hasVideo = selectedReviewMedia.some(m => m.isVideo);
+      const firstMedia = selectedReviewMedia[0];
+      const grid = document.getElementById('reviews-grid');
+      const card = document.createElement('article');
+      card.setAttribute('data-media', hasVideo ? 'video' : 'photo');
+      card.className = 'review-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md';
+
+      let mediaHtml = `<img src="https://lh3.googleusercontent.com/aida/ALJJyrBs1u764HlNajOsmmqV8AcHRyQ_t2dkWmcUyEhTu_ISKJ-EyMb3vkiULFWVnanNqLRYRp2DKyX-8tY7TAU778nkEefjnHCsR6akikMhiZfx8ZMg9heoX1_Mco-SkBLBcNNsSq4O1MoSoiZnIEmYoqbjjG350CZ46qE0y1sVBQXWMGhFsdnPptMoZFHT0AI51ghrYc24RY4piAt2NOxXp3MsDbB2QBj4jL87tW2sSSoKo8CfGF4gIXK3mDYjIg" alt="Customer review by ${author}" class="w-full h-48 object-cover rounded-md border border-light-outline-variant">`;
+      if (firstMedia && firstMedia.isVideo) {
+        mediaHtml = `<video src="${firstMedia.url}" controls class="w-full h-48 object-cover rounded-md border border-light-outline-variant bg-light-surface-container"></video>`;
+      } else if (firstMedia) {
+        mediaHtml = `<img src="${firstMedia.url}" alt="Customer review by ${author}" class="w-full h-48 object-cover rounded-md border border-light-outline-variant">`;
+      }
+      const badgeText = hasVideo ? 'Video Review' : 'Photo';
+      const badgeIcon = hasVideo ? 'play_circle' : 'photo_camera';
+      const starsStr = '★'.repeat(selectedReviewStars) + '☆'.repeat(5 - selectedReviewStars);
+
+      card.innerHTML = `
+        <div class="relative">
+          ${mediaHtml}
+          <span class="absolute bottom-2 left-2 inline-flex items-center gap-1 rounded-full bg-light-surface-bright/95 ${hasVideo ? 'text-light-primary' : 'text-light-on-surface'} border border-light-outline-variant px-gutter-sm py-0.5 font-label text-label-sm">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">${badgeIcon}</span>
+            <span>${badgeText}</span>
+          </span>
+        </div>
+        <div class="flex items-center justify-between gap-gutter-xs">
+          <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs">
+            <span class="material-symbols-outlined text-label-md" aria-hidden="true">verified</span>
+            <span class="font-label text-label-sm">Verified Delivery</span>
+          </span>
+          <span class="font-label text-label-md text-light-tertiary">${starsStr}</span>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface text-pretty">"${text}"</p>
+        <span class="font-label text-label-md text-light-on-surface-variant mt-auto">${author} &bull; Verified Buyer</span>
+      `;
+      grid.prepend(card);
+      document.getElementById('rev-status').hidden = false;
+    }
+  </script>
+
+
+</body></html>

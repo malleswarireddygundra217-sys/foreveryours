@@ -1,0 +1,744 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Decor, Accessories &amp; Return Gifts — Forever Yours</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'blush-pink': '#F4D9DC',
+        'warm-ivory': '#FAF6F0',
+        'cream-white': '#FFFDF9',
+        'muted-lavender': '#E3D9EB',
+        'sage-green': '#6B7F6E',
+        'champagne-gold': '#C8A96A',
+        'success': '#386A45',
+        'warning': '#8E6312',
+        'light-primary': '#703341',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8C4A58',
+        'light-on-primary-container': '#FFCBD3',
+        'light-secondary': '#506353',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D2E8D4',
+        'light-on-secondary-container': '#223427',
+        'light-tertiary': '#5A430E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F6D491',
+        'light-on-tertiary-container': '#261A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F3',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FDF9F3',
+        'light-surface-dim': '#DDDAD4',
+        'light-surface-bright': '#FFFDF9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3ED',
+        'light-surface-container': '#F1EDE7',
+        'light-surface-container-high': '#EBE8E2',
+        'light-surface-container-highest': '#E6E2DC',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#F4DDDF',
+        'light-on-surface-variant': '#524345',
+        'light-outline': '#857375',
+        'light-outline-variant': '#D7C1C4',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EA',
+        'light-inverse-primary': '#FFB2BF',
+        'dark-primary': '#FFB2BF',
+        'dark-on-primary': '#551D2B',
+        'dark-primary-container': '#8C4A58',
+        'dark-on-primary-container': '#FFCBD3',
+        'dark-secondary': '#B7CCB8',
+        'dark-on-secondary': '#223427',
+        'dark-secondary-container': '#384B3C',
+        'dark-on-secondary-container': '#D2E8D4',
+        'dark-tertiary': '#E3C281',
+        'dark-on-tertiary': '#402D00',
+        'dark-tertiary-container': '#735B24',
+        'dark-on-tertiary-container': '#FFEFD5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141310',
+        'dark-on-background': '#E6E2DC',
+        'dark-surface': '#141310',
+        'dark-surface-dim': '#141310',
+        'dark-surface-bright': '#3A3935',
+        'dark-surface-container-lowest': '#0F0E0B',
+        'dark-surface-container-low': '#1C1C18',
+        'dark-surface-container': '#20201C',
+        'dark-surface-container-high': '#2B2A26',
+        'dark-surface-container-highest': '#363531',
+        'dark-on-surface': '#E6E2DC',
+        'dark-surface-variant': '#524345',
+        'dark-on-surface-variant': '#D7C1C4',
+        'dark-outline': '#9F8C8E',
+        'dark-outline-variant': '#524345',
+        'dark-inverse-surface': '#E6E2DC',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#8C4A58',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-sm': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Gelasio"', 'sans-serif'],
+        'headline': ['"Gelasio"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- A. Announcement Bar -->
+  <div class="bg-light-primary text-light-on-primary px-gutter-md py-gutter-sm">
+    <div class="max-w-[1280px] mx-auto flex flex-wrap items-center justify-center gap-x-gutter-lg gap-y-gutter-xs text-center">
+      <span data-design-text-token="label-md" class="font-label text-label-md">Make Every Moment Bloom.</span>
+      <span aria-hidden="true" class="hidden sm:inline text-light-on-primary-container">•</span>
+      <span data-design-text-token="label-md" class="font-label text-label-md">Customized Floral Gifts Made With Love.</span>
+    </div>
+  </div>
+
+  <!-- B. Navigation Bar (Exact Shell Parity) -->
+  <header class="sticky top-0 z-30 bg-light-surface-bright border-b border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <a href="../forever-yours-homepage/ForeverYoursHomepage.html" class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">local_florist</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tracking-tight">Forever Yours</span>
+        </a>
+      </div>
+
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../forever-yours-homepage/ForeverYoursHomepage.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Home</a>
+        <a href="../shop-catalogue/ShopCatalogue.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Shop</a>
+        <a href="HomeDecorAndAccessories.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-gutter-xs">Categories</a>
+        <a href="../customize-bouquet/CustomizeYourBouquet.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Customize Your Bouquet</a>
+        <a href="../forever-yours-homepage/ForeverYoursHomepage.html#why-forever-yours" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Our Story</a>
+        <a href="../contact-support/ForeverYoursContactSupport.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm">
+        <button type="button" aria-label="Search keepsakes" onclick="document.getElementById(&#39;decor-search&#39;).focus()" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+        </button>
+        <button type="button" aria-label="Wishlist" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+          <span id="decor-wishlist-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-0.5 -right-0.5 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-light-primary text-light-on-primary text-label-sm tabular-nums">1</span>
+        </button>
+        <a href="../cart-checkout/ForeverYoursCartCheckout.html" aria-label="Shopping bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span id="decor-bag-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-0.5 -right-0.5 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-light-primary text-light-on-primary text-label-sm tabular-nums">2</span>
+        </a>
+        <a href="../my-account/ForeverYoursMyAccount.html" class="hidden sm:inline-flex items-center gap-gutter-xs rounded-full border border-light-outline-variant px-gutter-md py-gutter-sm text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Login / My Account</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1280px] w-full mx-auto px-gutter-md lg:px-page-margin py-section-sm flex flex-col gap-gutter-xl">
+
+    <!-- Page Header -->
+    <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs max-w-2xl">
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="self-start inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs">
+          <span class="material-symbols-outlined text-label-md" aria-hidden="true">auto_awesome</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Curated Miniatures &amp; Event Favors</span>
+        </span>
+        <h1 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">Home Decor, Accessories &amp; Return Gifts</h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">Handcrafted floral accents for cozy corners, everyday bag charms, hair clips, and memorable celebration favors that never wilt.</p>
+      </div>
+
+      <!-- Search + Sort -->
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <div class="relative flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined absolute left-gutter-md text-light-on-surface-variant text-title-md">search</span>
+          <input id="decor-search" type="search" oninput="applyDecorFilters()" placeholder="Search vases, keychains..." class="w-56 sm:w-64 rounded-full border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+        <select id="decor-sort" onchange="applyDecorFilters()" aria-label="Sort items" class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          <option value="popular">Sort: Popularity</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- 6-Category Quick Spotlight Cards -->
+    <section aria-label="Collection Categories" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+      <button type="button" onclick="selectDecorCategory(&#39;Home Decor&#39;)" class="group text-left rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCl08ima-A-d6gzlGntzoEhGEkGFdH0XINOGv3qibT8xyZ3TTE7YUS8XzYQ7WTON8g_XbXYUCy86AyIOr_gQL7e8RQufKhCPUwUGbE_h97BOj2XHoicGdN0_aXZ1vZer9kMcvEZkXi_UMOT-pz0hVjsDdEDJ-0KkFMMLxDXezNfTE9GTSGZh4QjytUTQWF3P5_rO_7MXJj86z7VL8LJ7D7Z-H0-wJ85iysayESm_P8Iyog-8WgZ0HvMtI" alt="Handcrafted floral table vase" class="w-16 h-16 rounded-lg object-cover shrink-0 border border-light-outline-variant">
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary">Home Decor</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Table vases &amp; desk blooms</span>
+        </div>
+      </button>
+
+      <button type="button" onclick="selectDecorCategory(&#39;Wall Hangers&#39;)" class="group text-left rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrASUUPy833Q5K22XO9bpv7GE4ir3vqtqM9T6Nd33PqghJXNQ0C8L6vX7y8FXJxREj30BICZoChan5szjuNQ8kXnTHMw7JkWWhENVAcVsm-fLn_P0QibkUTaHj45THff7LsfXp9baHFw4CiH8rYMo6_5DJImwIjzKDde13tJvKS3DxHdJqXzV-SW3EkxP8lyilMEMl95KKlbazr7u2kNDw8GoyLw0Wzoj805OWIyYfTobCe4DcYoF-Hd6-AnPg" alt="Handcrafted floral wall hanger wreath" class="w-16 h-16 rounded-lg object-cover shrink-0 border border-light-outline-variant">
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary">Wall Hangers</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Floral wreaths &amp; door garlands</span>
+        </div>
+      </button>
+
+      <button type="button" onclick="selectDecorCategory(&#39;Curtain Holders&#39;)" class="group text-left rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAoYOlOJWEPLmH0EGEfS5RdxWu3GFACsr-uYR9mvyXxFWjQkbjOqwHL9KWXI7tGdf0ECFiCH_tzXSoPktVGdBMa_u5vgquPfwCcFN1S5AwChRzmKl0nWlWJgMIgFX5t3IGkWl6vc79jH6w9cAj-SxusjFfBVTBc6o3i-DgNtXDpDCmmZei6F6fhYkNfh3nv4ao-qH5z9GECCWga1OQkCk6sELVhSghIhB5MbkJsqSBebYDfpzZ_hPA822a14uDwCA" alt="Handcrafted floral curtain tieback holder" class="w-16 h-16 rounded-lg object-cover shrink-0 border border-light-outline-variant">
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary">Curtain Holders</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Floral tiebacks &amp; vine clasps</span>
+        </div>
+      </button>
+
+      <button type="button" onclick="selectDecorCategory(&#39;Keychains&#39;)" class="group text-left rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwo5okkvwyIns0_87ExgNyXTwvGk6csumJs-w8NHRiVFBp1-YhoiFzt-PQXAsBNamlxaXJYGHbSTGFG7Dpv5QBgTYqZ9oyiXH1mo4aqvpY7OCSJvujJF8xBU9i9ItU_OhOjRmMixaAci6-HlqsX39fWdDvwjm_brwAcqTAuIUjxUqzE1hCSuXRxoOS0BLUWqT2vOZBa7CqkKS8VDw9y2xRuEWr0HyxFV3II5KZuuZN4A8LxrY8tsaZVjP452c" alt="Floral pipe-cleaner keychains" class="w-16 h-16 rounded-lg object-cover shrink-0 border border-light-outline-variant">
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary">Small Keychains</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Bag charms &amp; keyrings</span>
+        </div>
+      </button>
+
+      <button type="button" onclick="selectDecorCategory(&#39;Hair Accessories&#39;)" class="group text-left rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtHS5v4nr_jDRC2vNoH8cZPS5UHnQHABivAVEyTaaBc4fW3rXyM5t-ZZZFVndoJJRfl9sQ9r7tHc9Bm90YDQD0c-HXx-rDm1eefzcqCW8TaQ36s7pYn2IgJvzWR4KuA6pRrTmpl0Sm9S85m9SZYFD-_9LRlQxHnMZs3BumSqKF3AvGHwOtQIyLAdw4X62xaxVDD9DTMwLd8qqNmwnV9gEZR9ENmG9xDENIHXpk0K55wPO_YJ_SN7mr" alt="Pastel floral hair clips" class="w-16 h-16 rounded-lg object-cover shrink-0 border border-light-outline-variant">
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary">Hair Accessories</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Clips, pins &amp; headbands</span>
+        </div>
+      </button>
+
+      <button type="button" onclick="selectDecorCategory(&#39;Return Gifts&#39;)" class="group text-left rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdCD_rr8_SZJVspBGHlZYPADu2lZSoYZMXYqe5hkVnHjyhytH-iz3_7Ut8rndHNPne4FzN7IFuIu-BSYyh4QozMzvVKmlFfj9lKTzMgCtoZZOml9t-G4JSmm6f0mzDMbCYUh86CwUEoKH-a9bw0jPbrT6h6ovZYju6vi-A7bVEa8YcRNIf4eKjTkVihpJJmaeyWnIM0jLNkF01DfgL_IEtvrqt7L7H_oNrkSiDktFgtMp8pK_pF-Pii0kRw2M" alt="Luxury floral return gift boxes" class="w-16 h-16 rounded-lg object-cover shrink-0 border border-light-outline-variant">
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface group-hover:text-light-primary">Return Gifts</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Wedding &amp; party favors</span>
+        </div>
+      </button>
+    </section>
+
+    <!-- Category Filter Pills & Count -->
+    <section class="flex flex-col gap-gutter-lg">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+        <div class="flex flex-wrap items-center gap-gutter-sm" id="decor-category-tabs">
+          <button type="button" data-cat="All" onclick="selectDecorCategory(&#39;All&#39;)" class="decor-tab rounded-full bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs font-label text-label-md">All Items</button>
+          <button type="button" data-cat="Home Decor" onclick="selectDecorCategory(&#39;Home Decor&#39;)" class="decor-tab rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-surface-variant">Home Decor</button>
+          <button type="button" data-cat="Wall Hangers" onclick="selectDecorCategory(&#39;Wall Hangers&#39;)" class="decor-tab rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-surface-variant">Wall Hangers</button>
+          <button type="button" data-cat="Curtain Holders" onclick="selectDecorCategory(&#39;Curtain Holders&#39;)" class="decor-tab rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-surface-variant">Curtain Holders</button>
+          <button type="button" data-cat="Keychains" onclick="selectDecorCategory(&#39;Keychains&#39;)" class="decor-tab rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-surface-variant">Small Keychains</button>
+          <button type="button" data-cat="Hair Accessories" onclick="selectDecorCategory(&#39;Hair Accessories&#39;)" class="decor-tab rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-surface-variant">Hair Accessories</button>
+          <button type="button" data-cat="Return Gifts" onclick="selectDecorCategory(&#39;Return Gifts&#39;)" class="decor-tab rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-surface-variant">Return Gifts</button>
+        </div>
+        <p id="decor-results-count" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">Showing 12 keepsakes</p>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="decor-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch"></div>
+
+      <div id="decor-empty-state" hidden class="rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-xl text-center flex flex-col items-center gap-gutter-md">
+        <span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">filter_vintage</span>
+        <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">No matching keepsakes found</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md">Try clearing your search or switching categories to explore all handcrafted pieces.</p>
+        <button type="button" onclick="resetDecorFilters()" class="rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Show All Items</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Custom Name Wall Hanger Studio -->
+    <section id="custom-wall-hanger" class="rounded-xl border border-champagne-gold/60 bg-light-surface-container-lowest p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+      <div class="lg:col-span-5 relative rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+        <img id="wall-preview-img" src="https://lh3.googleusercontent.com/aida/ALJJyrASUUPy833Q5K22XO9bpv7GE4ir3vqtqM9T6Nd33PqghJXNQ0C8L6vX7y8FXJxREj30BICZoChan5szjuNQ8kXnTHMw7JkWWhENVAcVsm-fLn_P0QibkUTaHj45THff7LsfXp9baHFw4CiH8rYMo6_5DJImwIjzKDde13tJvKS3DxHdJqXzV-SW3EkxP8lyilMEMl95KKlbazr7u2kNDw8GoyLw0Wzoj805OWIyYfTobCe4DcYoF-Hd6-AnPg" alt="Custom name floral wall hanger preview" class="w-full h-80 object-cover">
+        <div class="absolute inset-0 flex items-center justify-center p-gutter-lg">
+          <div class="rounded-lg bg-light-surface-bright/95 border border-champagne-gold/70 px-gutter-lg py-gutter-md text-center shadow-md max-w-xs">
+            <span id="wall-preview-name" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary block">The Sharma Home</span>
+            <span id="wall-preview-finish" data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary uppercase tracking-wider">Champagne Gold Script</span>
+          </div>
+        </div>
+        <span class="absolute top-3 left-3 rounded-full bg-light-tertiary-container text-light-tertiary px-gutter-sm py-gutter-xs font-label text-label-sm tabular-nums">21% OFF</span>
+      </div>
+
+      <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">Personalized Wall Hangers</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Custom Name Floral Wall Hanger</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Personalize a handcrafted pipe-cleaner floral wreath with your family name, couple initials, or nursery name for doors, bedrooms, and entryways.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Custom Name / Text</span>
+            <input id="wall-custom-name" type="text" maxlength="28" value="The Sharma Home" oninput="updateWallHangerPreview()" placeholder="e.g., Ananya&#39;s Room" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Wreath Floral Palette</span>
+            <select id="wall-wreath-palette" onchange="updateWallHangerPreview()" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="../../images/decor_wall_hanger.jpg">Blush Rose &amp; Eucalyptus</option>
+              <option value="../../images/cat_roses.jpg">Warm Ivory &amp; Dusty Rose</option>
+              <option value="../../images/cat_lavender.jpg">Muted Lavender &amp; Daisy</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Lettering Style:</span>
+          <button type="button" onclick="selectWallFinish(this, &#39;Champagne Gold Script&#39;)" class="wall-finish-btn rounded-full border-2 border-light-primary bg-light-surface-variant px-gutter-md py-gutter-xs font-label text-label-md text-light-on-surface">Champagne Gold Script</button>
+          <button type="button" onclick="selectWallFinish(this, &#39;Warm Ivory Wood&#39;)" class="wall-finish-btn rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-xs font-label text-label-md text-light-on-surface">Warm Ivory Wood</button>
+          <button type="button" onclick="selectWallFinish(this, &#39;Rose-Pink Wire&#39;)" class="wall-finish-btn rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-xs font-label text-label-md text-light-on-surface">Rose-Pink Wire</button>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+          <div class="flex items-baseline gap-gutter-sm">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">₹1,349</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant line-through tabular-nums">₹1,699</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">Includes custom name plaque</span>
+          </div>
+          <button type="button" onclick="addCustomWallHangerToBag()" class="rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Add Custom Wall Hanger to Bag</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Optional Gift Wrapping Add-On -->
+    <section id="gift-wrapping-addon" class="rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div class="flex items-start gap-gutter-md">
+          <span class="w-11 h-11 rounded-full bg-light-surface-variant text-light-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">redeem</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Add Gift Wrapping (Optional)</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Sending a wall hanger, vase, keychain, or hair accessory as a gift? Add luxury wrapping and a handwritten note if needed.</p>
+          </div>
+        </div>
+        <label class="inline-flex items-center gap-gutter-sm cursor-pointer shrink-0 rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm">
+          <input id="gift-wrap-toggle" type="checkbox" onchange="toggleGiftWrapSection()" class="rounded border-light-outline text-light-primary focus:ring-light-primary">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Include Gift Wrapping</span>
+        </label>
+      </div>
+
+      <div id="gift-wrap-options" hidden class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+        <button type="button" onclick="selectGiftWrapStyle(this, &#39;Korean Blush Paper &amp; Ribbon&#39;, 99)" class="gift-wrap-card text-left rounded-lg border-2 border-light-primary bg-light-surface-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Korean Blush Paper</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary tabular-nums">+₹99</span>
+          </div>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Blush matte wrap with satin ribbon bow</span>
+        </button>
+
+        <button type="button" onclick="selectGiftWrapStyle(this, &#39;Warm Ivory &amp; Champagne Gold&#39;, 149)" class="gift-wrap-card text-left rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Ivory &amp; Gold Box</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary tabular-nums">+₹149</span>
+          </div>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Rigid ivory box with champagne gold ribbon</span>
+        </button>
+
+        <div class="rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+          <label for="gift-wrap-note" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Optional Gift Note</label>
+          <input id="gift-wrap-note" type="text" placeholder="e.g., Happy Birthday! Love, Aarav" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-body-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+      </div>
+    </section>
+
+    <!-- Return Gifts & Bulk Custom Orders Banner -->
+    <section class="rounded-xl border border-champagne-gold/60 bg-light-surface-container-low p-gutter-xl flex flex-col lg:flex-row items-start lg:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs max-w-2xl">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-tertiary uppercase">Bulk &amp; Event Favors</span>
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Planning Wedding, Baby Shower, or Birthday Return Gifts?</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Order sets of 15+ personalized floral keychains, mini vases, or gift boxes with custom thank-you tags and enjoy up to 25% bulk savings. <strong class="text-light-on-surface">Note:</strong> All handcrafted decor &amp; custom return-gift orders have no return or exchange.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+        <a href="../create-your-own-gift/CreateYourOwnGift.html" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Request Bulk Custom Quote</span>
+        </a>
+        <a href="https://wa.me/919876543210?text=Hi%20Forever%20Yours%2C%20I%27d%20like%20a%20quote%20for%20return%20gifts!" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-full border border-light-primary text-light-primary px-gutter-lg py-gutter-sm hover:bg-light-surface-variant transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">WhatsApp Concierge</span>
+        </a>
+      </div>
+    </section>
+
+    <div id="decor-toast" hidden role="status" class="fixed bottom-6 right-6 z-40 rounded-full bg-light-on-surface text-light-surface-bright px-gutter-lg py-gutter-sm shadow-lg font-label text-label-md"></div>
+  </main>
+
+  <!-- K. Footer (Exact Shell Parity) -->
+  <footer id="footer" class="bg-light-surface-container border-t border-light-outline-variant py-section-sm mt-section-sm">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Forever Yours</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Handcrafted pipe-cleaner floral keepsakes designed to turn meaningful emotions into lasting gifts.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Explore</h3>
+        <ul class="flex flex-col gap-gutter-xs text-body-md text-light-on-surface-variant">
+          <li><a href="../forever-yours-homepage/ForeverYoursHomepage.html#why-forever-yours" class="hover:text-light-primary">About Forever Yours</a></li>
+          <li><a href="../shop-catalogue/ShopCatalogue.html" class="hover:text-light-primary">Shop</a></li>
+          <li><a href="../customize-bouquet/CustomizeYourBouquet.html" class="hover:text-light-primary">Customization</a></li>
+          <li><a href="../contact-support/ForeverYoursContactSupport.html" class="hover:text-light-primary">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Customer Care</h3>
+        <ul class="flex flex-col gap-gutter-xs text-body-md text-light-on-surface-variant">
+          <li><a href="../contact-support/ForeverYoursContactSupport.html" class="hover:text-light-primary">FAQs</a></li>
+          <li><a href="../order-tracking/ForeverYoursOrderTracking.html" class="hover:text-light-primary">Track Order</a></li>
+          <li><a href="#footer" class="hover:text-light-primary">Shipping Policy</a></li>
+          <li><a href="#footer" class="hover:text-light-primary">Return and Refund Policy</a></li>
+          <li><a href="#footer" class="hover:text-light-primary">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Connect</h3>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Instagram: @foreveryours.studio</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">care@foreveryours.in</p>
+      </div>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="ba55b3c3b777f9cd===../../images/decor_table_vase.jpg|||b26a359ca3e2d8a0===../../images/cat_lavender.jpg|||b09e0e76c625ca58===../../images/acc_floral_keychain.jpg|||e1c9405f8ad1443e===../../images/cat_daisies.jpg|||995c1fd33e5e7c51===../../images/acc_hair_clips.jpg|||cf92a533e25a7edf===../../images/cat_tulips.jpg|||52db85fdc0c34339===../../images/gift_return_favors.jpg|||f5fe8ae8a982b264===../../images/prod_luxury_blush.jpg|||5ebb5d6621352578===../../images/decor_wall_hanger.jpg|||69398a7165372cf9===../../images/cat_roses.jpg|||a006e5d009df01c8===../../images/decor_curtain_holder.jpg|||66e9856b5b3042ae===../../images/cat_sunflowers.jpg">
+    const decorItems = [
+      {
+        id: 1,
+        name: 'Blush Tulip Ceramic Table Vase',
+        category: 'Home Decor',
+        price: 899,
+        originalPrice: 1099,
+        discountPct: 18,
+        subtitle: 'Matte ivory vase with 5 everlasting stems',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrCCl08ima-A-d6gzlGntzoEhGEkGFdH0XINOGv3qibT8xyZ3TTE7YUS8XzYQ7WTON8g_XbXYUCy86AyIOr_gQL7e8RQufKhCPUwUGbE_h97BOj2XHoicGdN0_aXZ1vZer9kMcvEZkXi_UMOT-pz0hVjsDdEDJ-0KkFMMLxDXezNfTE9GTSGZh4QjytUTQWF3P5_rO_7MXJj86z7VL8LJ7D7Z-H0-wJ85iysayESm_P8Iyog-8WgZ0HvMtI',
+        popularity: 98
+      },
+      {
+        id: 2,
+        name: 'Bedside Lavender Bud Pot',
+        category: 'Home Decor',
+        price: 649,
+        originalPrice: 799,
+        discountPct: 19,
+        subtitle: 'Compact desk & nightstand floral accent',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrDnIO1GccueC2yBYiUhkUF7pHxaz6i0BsX4GkAdQdF8a9Vc9ejy8AwH8WKAk9LscIT9T6N-bRCwX0Ixr7Iw4z1k-uV0_xtQV_oRLb-wS9mImtWIeG45O0pKvqVm-OMbdYbslWQLyJE3zzPjf5uA_dZpVgemIvyrtAMLCGJg_D-EH002KCkDmiAs97kOq2_Qkc-rj6HrSl1kP0zRSQcdqn_IW6Fxkfheye9HUcd638Bt5_pEfJUR',
+        popularity: 86
+      },
+      {
+        id: 3,
+        name: 'Mini Blush Tulip Keychain',
+        category: 'Keychains',
+        price: 199,
+        originalPrice: 249,
+        discountPct: 20,
+        subtitle: 'Gold clasp ring • Lightweight bag charm',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrBwo5okkvwyIns0_87ExgNyXTwvGk6csumJs-w8NHRiVFBp1-YhoiFzt-PQXAsBNamlxaXJYGHbSTGFG7Dpv5QBgTYqZ9oyiXH1mo4aqvpY7OCSJvujJF8xBU9i9ItU_OhOjRmMixaAci6-HlqsX39fWdDvwjm_brwAcqTAuIUjxUqzE1hCSuXRxoOS0BLUWqT2vOZBa7CqkKS8VDw9y2xRuEWr0HyxFV3II5KZuuZN4A8LxrY8tsaZVjP452c',
+        popularity: 99
+      },
+      {
+        id: 4,
+        name: 'Sunny Daisy Pair Keyring Set',
+        category: 'Keychains',
+        price: 349,
+        originalPrice: 429,
+        discountPct: 19,
+        subtitle: 'Set of 2 matching floral keychains',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrCW9bNNkw1cpWP-AiRSS7XMm48kx3nwhpIHzrUG_ahSYLwxzHEtkTY2tH2HjSQEYUFKpVbGy0mZkrNyY7ehRQuAItmFa4i7QSsYzU54OwTSQtItPmiiMgI2iEvS0YAh1VpCy3jYG0n_bCrIFshxmgr_I9cVhhgr22Fo95P4hl93xO3v4KMMMRMM9dXFFmR6ZJQ2zdsTj5WfXRIHedlyG7z6s4rV1TZTAM19RmMoe3xNF0zFwWU',
+        popularity: 88
+      },
+      {
+        id: 5,
+        name: 'Pastel Rose & Pearl Hair Clips',
+        category: 'Hair Accessories',
+        price: 279,
+        originalPrice: 349,
+        discountPct: 20,
+        subtitle: 'Set of 2 alligator clips with soft petals',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrBtHS5v4nr_jDRC2vNoH8cZPS5UHnQHABivAVEyTaaBc4fW3rXyM5t-ZZZFVndoJJRfl9sQ9r7tHc9Bm90YDQD0c-HXx-rDm1eefzcqCW8TaQ36s7pYn2IgJvzWR4KuA6pRrTmpl0Sm9S85m9SZYFD-_9LRlQxHnMZs3BumSqKF3AvGHwOtQIyLAdw4X62xaxVDD9DTMwLd8qqNmwnV9gEZR9ENmG9xDENIHXpk0K55wPO_YJ_SN7mr',
+        popularity: 95
+      },
+      {
+        id: 6,
+        name: 'Lavender Bloom Claw & Pin Duo',
+        category: 'Hair Accessories',
+        price: 329,
+        originalPrice: 399,
+        discountPct: 18,
+        subtitle: 'Gentle-grip hair pin set in pastel tones',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrDCZ1HfTnaqDcEn6F_-h1OvCuHayZQS9kAbOGyuCZhC6Url1APPXHT-oKUjxB8_PWMylZ3nf10LvkrQEWmUGD7VGjJi6X5M7LmfJY3FXmatUqFgUUMTylBzZ7RC31i2u9dgSeMWMDpV48l6JY-Mz-RN2voXvZN7LPIEQ8myz0WGZFBWHZs20cDK2vDZCaNZfj2-SyQ18-Xb5r-dWj_JNg5jmCTW-ZCs6koVvDK9fy0eOKrRXQ',
+        popularity: 84
+      },
+      {
+        id: 7,
+        name: 'Ivory Favor Box (Pack of 10)',
+        category: 'Return Gifts',
+        price: 1499,
+        originalPrice: 1899,
+        discountPct: 21,
+        subtitle: 'Mini flower topper + custom thank-you tag',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrAdCD_rr8_SZJVspBGHlZYPADu2lZSoYZMXYqe5hkVnHjyhytH-iz3_7Ut8rndHNPne4FzN7IFuIu-BSYyh4QozMzvVKmlFfj9lKTzMgCtoZZOml9t-G4JSmm6f0mzDMbCYUh86CwUEoKH-a9bw0jPbrT6h6ovZYju6vi-A7bVEa8YcRNIf4eKjTkVihpJJmaeyWnIM0jLNkF01DfgL_IEtvrqt7L7H_oNrkSiDktFgtMp8pK_pF-Pii0kRw2M',
+        popularity: 97
+      },
+      {
+        id: 8,
+        name: 'Bridesmaid Mini Bouquet Favors (Set of 6)',
+        category: 'Return Gifts',
+        price: 1799,
+        originalPrice: 2249,
+        discountPct: 20,
+        subtitle: 'Wrapped in blush paper with satin ribbon',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrBs1u764HlNajOsmmqV8AcHRyQ_t2dkWmcUyEhTu_ISKJ-EyMb3vkiULFWVnanNqLRYRp2DKyX-8tY7TAU778nkEefjnHCsR6akikMhiZfx8ZMg9heoX1_Mco-SkBLBcNNsSq4O1MoSoiZnIEmYoqbjjG350CZ46qE0y1sVBQXWMGhFsdnPptMoZFHT0AI51ghrYc24RY4piAt2NOxXp3MsDbB2QBj4jL87tW2sSSoKo8CfGF4gIXK3mDYjIg',
+        popularity: 91
+      },
+      {
+        id: 9,
+        name: 'Custom Name Floral Wall Wreath',
+        category: 'Wall Hangers',
+        price: 1349,
+        originalPrice: 1699,
+        discountPct: 21,
+        subtitle: 'Personalized name plaque + blush rose hoop',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrASUUPy833Q5K22XO9bpv7GE4ir3vqtqM9T6Nd33PqghJXNQ0C8L6vX7y8FXJxREj30BICZoChan5szjuNQ8kXnTHMw7JkWWhENVAcVsm-fLn_P0QibkUTaHj45THff7LsfXp9baHFw4CiH8rYMo6_5DJImwIjzKDde13tJvKS3DxHdJqXzV-SW3EkxP8lyilMEMl95KKlbazr7u2kNDw8GoyLw0Wzoj805OWIyYfTobCe4DcYoF-Hd6-AnPg',
+        popularity: 96
+      },
+      {
+        id: 10,
+        name: 'Personalized Name Door Garland',
+        category: 'Wall Hangers',
+        price: 1099,
+        originalPrice: 1349,
+        discountPct: 19,
+        subtitle: '24-inch floral vine with custom name tag',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrBw8hx32xdh3BxRSEdMDvTTXhurpFWRUeE9Im6RDBIbnqTGtz7ZsqTtPg3sKuvKPVnzUzXYkdxG8UyAS4NIiNSEkJIUJKNsvcq6MhQh2xZKi8MsoQrpqMFr4-oYWAdejdKIfEs1WUS1MKRx-Vzw1XGS-xNHKgfH9x46BHs0qR_a-wlM6utqgSyROygMKyVdNCfrrrQuBMJaJRea5TwNe1DdongQo8EkJmVcZdpxrq6lQsocVw',
+        popularity: 89
+      },
+      {
+        id: 11,
+        name: 'Blush Tulip Curtain Tieback (Pair)',
+        category: 'Curtain Holders',
+        price: 699,
+        originalPrice: 849,
+        discountPct: 18,
+        subtitle: 'Flexible stem clasp fits sheer & drape curtains',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrAoYOlOJWEPLmH0EGEfS5RdxWu3GFACsr-uYR9mvyXxFWjQkbjOqwHL9KWXI7tGdf0ECFiCH_tzXSoPktVGdBMa_u5vgquPfwCcFN1S5AwChRzmKl0nWlWJgMIgFX5t3IGkWl6vc79jH6w9cAj-SxusjFfBVTBc6o3i-DgNtXDpDCmmZei6F6fhYkNfh3nv4ao-qH5z9GECCWga1OQkCk6sELVhSghIhB5MbkJsqSBebYDfpzZ_hPA822a14uDwCA',
+        popularity: 94
+      },
+      {
+        id: 12,
+        name: 'Golden Sunflower Curtain Holder Pair',
+        category: 'Curtain Holders',
+        price: 749,
+        originalPrice: 899,
+        discountPct: 17,
+        subtitle: 'Set of 2 cheerful floral curtain clasps',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrD9iF5nulbsciygF4SzRPNRrL8C_thvhPF0ufHVelMyYc0tKCmjkhilWyh-w__tAyVuEhxX7uiiwQ9ac5e__N7qsZQytMTdFshbWJjwzg-zT13JQ5Pp_ZtyjhCB_jQ5VMqwvQ0AODoEzXKGSHcynx7xo3usYt-2DuURe-Lp056ihk9KPGNv52q0Ax4bej5KXWHHgNdd-1yZoxmz_C-6MAcHOfYVthGRk6jeSo1-bkf_iqwSs6aRvWMaIQ',
+        popularity: 87
+      }
+    ];
+
+    let activeDecorCat = 'All';
+
+    function selectDecorCategory(cat) {
+      activeDecorCat = cat;
+      document.querySelectorAll('.decor-tab').forEach(btn => {
+        if (btn.dataset.cat === cat) {
+          btn.className = 'decor-tab rounded-full bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs font-label text-label-md';
+        } else {
+          btn.className = 'decor-tab rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-surface-variant';
+        }
+      });
+      applyDecorFilters();
+    }
+
+    function resetDecorFilters() {
+      document.getElementById('decor-search').value = '';
+      document.getElementById('decor-sort').value = 'popular';
+      selectDecorCategory('All');
+    }
+
+    function applyDecorFilters() {
+      const query = document.getElementById('decor-search').value.trim().toLowerCase();
+      const sort = document.getElementById('decor-sort').value;
+
+      let filtered = decorItems.filter(item => {
+        const matchesCat = activeDecorCat === 'All' || item.category === activeDecorCat;
+        const matchesSearch = !query || item.name.toLowerCase().includes(query) || item.subtitle.toLowerCase().includes(query) || item.category.toLowerCase().includes(query);
+        return matchesCat && matchesSearch;
+      });
+
+      if (sort === 'price-asc') filtered.sort((a, b) => a.price - b.price);
+      else if (sort === 'price-desc') filtered.sort((a, b) => b.price - a.price);
+      else filtered.sort((a, b) => b.popularity - a.popularity);
+
+      renderDecorGrid(filtered);
+    }
+
+    function renderDecorGrid(items) {
+      const grid = document.getElementById('decor-grid');
+      const empty = document.getElementById('decor-empty-state');
+      const count = document.getElementById('decor-results-count');
+
+      count.textContent = `Showing ${items.length} ${items.length === 1 ? 'keepsake' : 'keepsakes'}`;
+
+      if (!items.length) {
+        grid.innerHTML = '';
+        empty.hidden = false;
+        return;
+      }
+
+      empty.hidden = true;
+      grid.innerHTML = items.map(item => `
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col h-full">
+          <div class="relative">
+            <img src="${item.img}" alt="${item.name}" class="w-full h-56 object-cover">
+            <span class="absolute top-3 left-3 rounded-full bg-light-tertiary-container text-light-tertiary px-gutter-sm py-gutter-xs font-label text-label-sm tabular-nums">${item.discountPct}% OFF</span>
+            <button type="button" onclick="toggleDecorWishlist('${item.name}')" aria-label="Save ${item.name} to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-bright text-light-primary border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite_border</span>
+            </button>
+          </div>
+          <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">${item.category}</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${item.name}</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">${item.subtitle}</p>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+              <div class="flex items-baseline gap-gutter-xs">
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">₹${item.price.toLocaleString('en-IN')}</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">₹${item.originalPrice.toLocaleString('en-IN')}</span>
+              </div>
+              <button type="button" onclick="addDecorToBag('${item.name}')" class="rounded-full bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">Add to Bag</button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    let selectedGiftWrap = { label: 'Korean Blush Paper & Ribbon', price: 99 };
+
+    function toggleGiftWrapSection() {
+      const checked = document.getElementById('gift-wrap-toggle').checked;
+      document.getElementById('gift-wrap-options').hidden = !checked;
+    }
+
+    function selectGiftWrapStyle(btn, label, price) {
+      document.querySelectorAll('.gift-wrap-card').forEach(b => {
+        b.className = 'gift-wrap-card text-left rounded-lg border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs';
+      });
+      btn.className = 'gift-wrap-card text-left rounded-lg border-2 border-light-primary bg-light-surface-variant p-gutter-md flex flex-col gap-gutter-xs';
+      selectedGiftWrap = { label, price };
+    }
+
+    function addDecorToBag(name) {
+      const bagEl = document.getElementById('decor-bag-count');
+      bagEl.textContent = parseInt(bagEl.textContent || '0', 10) + 1;
+      const wrapEnabled = document.getElementById('gift-wrap-toggle').checked;
+      const wrapText = wrapEnabled ? ` with ${selectedGiftWrap.label} (+₹${selectedGiftWrap.price})` : '';
+      showDecorToast(`Added "${name}"${wrapText} to your bag.`);
+    }
+
+    function toggleDecorWishlist(name) {
+      const wishEl = document.getElementById('decor-wishlist-count');
+      wishEl.textContent = parseInt(wishEl.textContent || '0', 10) + 1;
+      showDecorToast(`Saved "${name}" to your wishlist.`);
+    }
+
+    function showDecorToast(msg) {
+      const toast = document.getElementById('decor-toast');
+      toast.textContent = msg;
+      toast.hidden = false;
+      clearTimeout(window._decorToastTimer);
+      window._decorToastTimer = setTimeout(() => { toast.hidden = true; }, 2600);
+    }
+
+    function updateWallHangerPreview() {
+      const nameVal = document.getElementById('wall-custom-name').value.trim();
+      document.getElementById('wall-preview-name').textContent = nameVal || 'Your Custom Name';
+      document.getElementById('wall-preview-img').src = document.getElementById('wall-wreath-palette').value;
+    }
+
+    function selectWallFinish(btn, finishLabel) {
+      document.querySelectorAll('.wall-finish-btn').forEach(b => {
+        b.className = 'wall-finish-btn rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-xs font-label text-label-md text-light-on-surface';
+      });
+      btn.className = 'wall-finish-btn rounded-full border-2 border-light-primary bg-light-surface-variant px-gutter-md py-gutter-xs font-label text-label-md text-light-on-surface';
+      document.getElementById('wall-preview-finish').textContent = finishLabel;
+    }
+
+    function addCustomWallHangerToBag() {
+      const nameVal = document.getElementById('wall-custom-name').value.trim() || 'Custom Name';
+      addDecorToBag(`Custom Wall Hanger ("${nameVal}")`);
+    }
+
+    applyDecorFilters();
+  </script>
+
+
+</body></html>
